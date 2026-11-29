@@ -10,16 +10,19 @@
 
 <div align="center">
 
-<table align="center">
-  <tr>
-    <td align="center" width="110"><a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/social/portfolio.png" height="64" alt="Portfolio" /></a><br/><sub><b>Portfolio</b></sub></td>
-    <td align="center" width="110"><a href="https://www.linkedin.com/in/chandankumar-ai/"><img src="./assets/social/linkedin.svg" height="64" alt="LinkedIn" /></a><br/><sub><b>LinkedIn</b></sub></td>
-    <td align="center" width="110"><a href="https://www.youtube.com/@aiwithrav"><img src="./assets/social/youtube.svg" height="64" alt="YouTube" /></a><br/><sub><b>YouTube</b></sub></td>
-    <td align="center" width="110"><a href="https://www.instagram.com/aiwithrav"><img src="./assets/social/instagram.svg" height="64" alt="Instagram" /></a><br/><sub><b>Instagram</b></sub></td>
-    <td align="center" width="110"><a href="https://x.com/aiwithrav"><img src="./assets/social/x.svg" height="64" alt="X" /></a><br/><sub><b>X</b></sub></td>
-    <td align="center" width="110"><a href="mailto:ravchandan15@gmail.com"><img src="./assets/social/gmail.svg" height="64" alt="Gmail" /></a><br/><sub><b>Gmail</b></sub></td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/social/portfolio.png" height="68" alt="Portfolio" title="Portfolio" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/chandankumar-ai/"><img src="./assets/social/linkedin.svg" height="68" alt="LinkedIn" title="LinkedIn" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.youtube.com/@aiwithrav"><img src="./assets/social/youtube.svg" height="68" alt="YouTube" title="YouTube" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/aiwithrav"><img src="./assets/social/instagram.svg" height="68" alt="Instagram" title="Instagram" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/aiwithrav"><img src="./assets/social/x.svg" height="68" alt="X" title="X" /></a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:ravchandan15@gmail.com"><img src="./assets/social/gmail.svg" height="68" alt="Gmail" title="Gmail" /></a>
+</p>
 
 </div>
 

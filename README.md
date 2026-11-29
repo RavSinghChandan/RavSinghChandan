@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0071e3,100:1d1d1f&height=240&section=header&text=Chandan%20Kumar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Senior%20AI%20Engineer%20%7C%20Builder%20%7C%20%23100DaysOfAI&descAlignY=62&descSize=20&descColor=86b9f5" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0071e3,100:1d1d1f&height=240&section=header&text=Chandan%20Kumar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Agentic%20AI%20Engineer%20%7C%20Cyber%20Team%20%C2%B7%20Deloitte%20USI%20%C2%B7%20Bengaluru&descAlignY=62&descSize=20&descColor=86b9f5" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=22&pause=1200&color=0071E3&center=true&vCenter=true&width=780&lines=I+build+AI+systems+that+survive+production+reality.;LangGraph+%7C+Hybrid+RAG+%7C+LLM+Guardrails+%7C+FastAPI;M.S.+in+AI+%26+Cyber+Security+%40+IIT+Patna+%E2%80%94+from+Jan+2027;5+production+AI+projects+%7C+1000%2B+tests+passing;Explaining+one+AI+concept+every+day+%E2%80%94+%23100DaysOfAI" />
+<img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=22&pause=1200&color=0071E3&center=true&vCenter=true&width=900&lines=Agentic+AI+Engineer;I+take+AI+from+problem+to+production.;Cyber+Team+%C2%B7+Deloitte+USI+%C2%B7+Bengaluru;M.S.+in+AI+%26+Cyber+Security%2C+IIT+Patna+%C2%B7+Pursuing+%C2%B7+From+Jan+2027" />
 
 </div>
 
@@ -28,7 +28,7 @@
 
 <a href="https://www.iitp.ac.in/"><img src="./assets/iitp-logo.png" height="72" alt="IIT Patna" /></a>
 
-**M.S. in Artificial Intelligence & Cyber Security, [IIT Patna](https://www.iitp.ac.in/)** &nbsp;·&nbsp; enrolled, from Jan 2027
+**M.S. in Artificial Intelligence & Cyber Security, [IIT Patna](https://www.iitp.ac.in/)** &nbsp;·&nbsp; Pursuing · From Jan 2027
 
 </div>
 
@@ -1221,7 +1221,7 @@ An agent platform where any application can plug in an AI agent with just a YAML
 
 ## 🎯 Open To
 
-[![Senior AI Engineer](https://img.shields.io/badge/Senior_AI_Engineer-0071e3?style=for-the-badge)](https://www.linkedin.com/in/chandankumar-ai/)
+[![Agentic AI Engineer](https://img.shields.io/badge/Agentic_AI_Engineer-0071e3?style=for-the-badge)](https://www.linkedin.com/in/chandankumar-ai/)
 &nbsp;
 [![Applied AI Engineer](https://img.shields.io/badge/Applied_AI_Engineer-7c3aed?style=for-the-badge)](https://www.linkedin.com/in/chandankumar-ai/)
 &nbsp;

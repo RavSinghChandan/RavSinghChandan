@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=22&pause=1200&color=0071E3&center=true&vCenter=true&width=780&lines=I+build+AI+systems+that+survive+production+reality.;LangGraph+%7C+Hybrid+RAG+%7C+LLM+Guardrails+%7C+FastAPI;5+production+AI+projects+%7C+1000%2B+tests+passing;Explaining+one+AI+concept+every+day+%E2%80%94+%23100DaysOfAI" />
+<img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=22&pause=1200&color=0071E3&center=true&vCenter=true&width=780&lines=I+build+AI+systems+that+survive+production+reality.;LangGraph+%7C+Hybrid+RAG+%7C+LLM+Guardrails+%7C+FastAPI;M.S.+in+AI+%26+Cyber+Security+%40+IIT+Patna+%E2%80%94+from+Jan+2027;5+production+AI+projects+%7C+1000%2B+tests+passing;Explaining+one+AI+concept+every+day+%E2%80%94+%23100DaysOfAI" />
 
 </div>
 
@@ -26,7 +26,9 @@
 
 <div align="center">
 
-🎓 **M.S. in Artificial Intelligence & Cyber Security, [IIT Patna](https://www.iitp.ac.in/)** &nbsp;·&nbsp; enrolled, from Jan 2027
+<a href="https://www.iitp.ac.in/"><img src="./assets/iitp-logo.png" height="72" alt="IIT Patna" /></a>
+
+**M.S. in Artificial Intelligence & Cyber Security, [IIT Patna](https://www.iitp.ac.in/)** &nbsp;·&nbsp; enrolled, from Jan 2027
 
 </div>
 

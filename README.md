@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0071e3,100:1d1d1f&height=240&section=header&text=Chandan%20Kumar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Agentic%20AI%20Engineer%20%7C%20Cyber%20Team%20%C2%B7%20Deloitte%20USI%20%C2%B7%20Bengaluru&descAlignY=62&descSize=20&descColor=86b9f5" width="100%"/>
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0071e3,100:1d1d1f&height=240&section=header&text=Chandan%20Kumar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Agentic%20AI%20Engineer%20%7C%20Cyber%20Team%20%C2%B7%20Deloitte%20USI%20%C2%B7%20Bengaluru&descAlignY=62&descSize=20&descColor=86b9f5" width="100%"/></a>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=22&pause=1200&color=0071E3&center=true&vCenter=true&width=900&lines=Agentic+AI+Engineer;I+take+AI+from+problem+to+production.;Cyber+Team+%C2%B7+Deloitte+USI+%C2%B7+Bengaluru;M.S.+in+AI+%26+Cyber+Security%2C+IIT+Patna+%C2%B7+Pursuing+%C2%B7+From+Jan+2027" />
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=22&pause=1200&color=0071E3&center=true&vCenter=true&width=900&lines=Agentic+AI+Engineer;I+take+AI+from+problem+to+production.;Cyber+Team+%C2%B7+Deloitte+USI+%C2%B7+Bengaluru;M.S.+in+AI+%26+Cyber+Security%2C+IIT+Patna+%C2%B7+Pursuing+%C2%B7+From+Jan+2027" /></a>
 
 </div>
 
@@ -28,11 +28,7 @@
 
 <div align="center">
 
-<a href="https://www.iitp.ac.in/"><img src="./assets/iitp-logo.png" height="130" alt="IIT Patna" /></a>
-
-<a href="https://www.iitp.ac.in/"><img src="./assets/iitp-degree.svg" width="860" alt="M.S. in Artificial Intelligence & Cyber Security, Indian Institute of Technology Patna" /></a>
-
-[![Enrolled](https://img.shields.io/badge/ENROLLED-FROM_JAN_2027-0071e3?style=for-the-badge&labelColor=1d1d1f)](https://www.iitp.ac.in/)
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#experience"><img src="./assets/iitp-card.svg" width="860" alt="M.S. in Artificial Intelligence and Cyber Security, Indian Institute of Technology Patna. Pursuing, from Jan 2027." /></a>
 
 </div>
 
@@ -55,7 +51,7 @@
 
 ### How It All Connects
 
-<img src="./assets/buckyball.svg" width="560" alt="A rotating buckminsterfullerene — 60 vertices, 90 bonds, 12 pentagons and 20 hexagons — carrying my 376 merged open-source pull requests as glowing atoms" />
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/buckyball.svg" width="560" alt="A rotating buckminsterfullerene — 60 vertices, 90 bonds, 12 pentagons and 20 hexagons — carrying my 376 merged open-source pull requests as glowing atoms" /></a>
 
 <sub>Every merged PR, carried on a C<sub>60</sub> buckyball. Real geometry: 60 vertices, 90 bonds, 12 pentagons, 20 hexagons.<br/><a href="https://chandan-kumar-ai-engineer.vercel.app/#graph">Spin the interactive version on my portfolio →</a></sub>
 
@@ -843,7 +839,7 @@
 
 ## ⚙️ Stack
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,angular,typescript,docker,aws,postgres,redis,kafka,git&perline=12" />
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,angular,typescript,docker,aws,postgres,redis,kafka,git&perline=12" /></a>
 
 <br/><br/>
 
@@ -1239,4 +1235,4 @@ An agent platform where any application can plug in an AI agent with just a YAML
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d1d1f,50:0071e3,100:000000&height=140&section=footer&text=Building+in+public.+%23100DaysOfAI+%E2%80%94+@aiwithrav&fontSize=18&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/>
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d1d1f,50:0071e3,100:000000&height=140&section=footer&text=Building+in+public.+%23100DaysOfAI+%E2%80%94+@aiwithrav&fontSize=18&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/></a>

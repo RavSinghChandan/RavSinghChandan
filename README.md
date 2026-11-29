@@ -10,17 +10,16 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white)](https://chandan-kumar-ai-engineer.vercel.app)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chandankumar-ai/)
-&nbsp;
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aiwithrav)
-&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aiwithrav)
-&nbsp;
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aiwithrav)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravchandan15@gmail.com)
+<table align="center">
+  <tr>
+    <td align="center" width="110"><a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/social/portfolio.png" height="64" alt="Portfolio" /></a><br/><sub><b>Portfolio</b></sub></td>
+    <td align="center" width="110"><a href="https://www.linkedin.com/in/chandankumar-ai/"><img src="./assets/social/linkedin.svg" height="64" alt="LinkedIn" /></a><br/><sub><b>LinkedIn</b></sub></td>
+    <td align="center" width="110"><a href="https://www.youtube.com/@aiwithrav"><img src="./assets/social/youtube.svg" height="64" alt="YouTube" /></a><br/><sub><b>YouTube</b></sub></td>
+    <td align="center" width="110"><a href="https://www.instagram.com/aiwithrav"><img src="./assets/social/instagram.svg" height="64" alt="Instagram" /></a><br/><sub><b>Instagram</b></sub></td>
+    <td align="center" width="110"><a href="https://x.com/aiwithrav"><img src="./assets/social/x.svg" height="64" alt="X" /></a><br/><sub><b>X</b></sub></td>
+    <td align="center" width="110"><a href="mailto:ravchandan15@gmail.com"><img src="./assets/social/gmail.svg" height="64" alt="Gmail" /></a><br/><sub><b>Gmail</b></sub></td>
+  </tr>
+</table>
 
 </div>
 
@@ -28,9 +27,7 @@
 
 <a href="https://www.iitp.ac.in/"><img src="./assets/iitp-logo.png" height="130" alt="IIT Patna" /></a>
 
-<h2>🎓 M.S. in Artificial Intelligence &amp; Cyber Security</h2>
-
-<h3><a href="https://www.iitp.ac.in/">Indian Institute of Technology Patna</a></h3>
+<a href="https://www.iitp.ac.in/"><img src="./assets/iitp-degree.svg" width="860" alt="M.S. in Artificial Intelligence & Cyber Security, Indian Institute of Technology Patna" /></a>
 
 [![Enrolled](https://img.shields.io/badge/ENROLLED-FROM_JAN_2027-0071e3?style=for-the-badge&labelColor=1d1d1f)](https://www.iitp.ac.in/)
 

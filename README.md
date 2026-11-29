@@ -43,7 +43,7 @@
 
 ### How It All Connects
 
-<img src="./assets/buckyball.svg" width="560" alt="A rotating buckminsterfullerene — 60 vertices, 90 bonds, 12 pentagons and 20 hexagons — carrying my 371 merged open-source pull requests as glowing atoms" />
+<img src="./assets/buckyball.svg" width="560" alt="A rotating buckminsterfullerene — 60 vertices, 90 bonds, 12 pentagons and 20 hexagons — carrying my 372 merged open-source pull requests as glowing atoms" />
 
 <sub>Every merged PR, carried on a C<sub>60</sub> buckyball. Real geometry: 60 vertices, 90 bonds, 12 pentagons, 20 hexagons.<br/><a href="https://chandan-kumar-ai-engineer.vercel.app/#graph">Spin the interactive version on my portfolio →</a></sub>
 
@@ -109,6 +109,8 @@
   <a href="https://github.com/google/sentencepiece/pull/1393"><img src="./assets/sentencepiece-logo.png" height="46" alt="sentencepiece" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/BrianPugh/cyclopts/pull/1097"><img src="./assets/cyclopts-logo.png" height="46" alt="Cyclopts" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/lmcinnes/umap/pull/1369"><img src="./assets/umap-logo.png" height="46" alt="UMAP" /></a>
 </p>
 
 [![joblib](https://img.shields.io/badge/✓_MERGED-joblib%2Fjoblib_(4.1k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joblib/joblib/pull/1812)
@@ -141,10 +143,11 @@
 [![OCRmyPDF](https://img.shields.io/badge/✓_MERGED-ocrmypdf%2FOCRmyPDF_(35.4k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ocrmypdf/OCRmyPDF/pull/1785)
 [![sentencepiece](https://img.shields.io/badge/✓_MERGED-google%2Fsentencepiece_(12.2k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/google/sentencepiece/pull/1393)
 [![cyclopts](https://img.shields.io/badge/✓_MERGED-BrianPugh%2Fcyclopts_(1.3k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BrianPugh/cyclopts/pull/1097)
+[![umap](https://img.shields.io/badge/✓_MERGED-lmcinnes%2Fumap_(8.3k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lmcinnes/umap/pull/1369)
 
-**Merged per month (2026):** Jul **3** · Aug **45** · Sep **18** · Oct **116** · Nov **189** 🏆 <sub>(new record — beat October)</sub>
+**Merged per month (2026):** Jul **3** · Aug **45** · Sep **18** · Oct **116** · Nov **190** 🏆 <sub>(new record — beat October)</sub>
 
-**371 merged pull requests across 31 libraries.** Grouped by project — click any row to expand.
+**372 merged pull requests across 32 libraries.** Grouped by project — click any row to expand.
 
 | Library | Merged | Focus |
 |---|---|---|
@@ -179,6 +182,7 @@
 | [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) `35.4k★` | **1** | OCR pipeline input checks |
 | [google/sentencepiece](https://github.com/google/sentencepiece) `12.2k★` | **1** | Path-like arguments in the Python wrapper |
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) `1.3k★` | **1** | Invalid Decimal and Fraction input as a coercion error |
+| [lmcinnes/umap](https://github.com/lmcinnes/umap) `8.3k★` | **1** | Scipy sparse array input |
 
 <details>
 <summary><b>py-pdf/pypdf</b> &nbsp;<code>10.3k★</code> &nbsp;—&nbsp; 87 merged &nbsp;<i>(click to expand)</i></summary>
@@ -790,9 +794,18 @@
 
 </details>
 
-> 🔄 **In review — 62 open PRs:** fpdf2 14 · marko 5 · svglib 5 · typeguard 5 · fonttools 3 · evaluate 2 · joblib 2 · mistune 2 · narwhals 2 · pdfannots 2 · pygments 2 · pypdf 2 · OCRmyPDF · distlib · doctr · imagehash · kokoro-onnx · mteb · odfpy · pikepdf · pyelftools · python-jose · python-markdown2 · ragas · sentencepiece · umap · urllib3 — [see them all](https://github.com/pulls?q=is%3Apr%20is%3Aopen%20archived%3Afalse%20author%3ARavSinghChandan%20-user%3ARavSinghChandan)
+<details>
+<summary><b>lmcinnes/umap</b> &nbsp;<code>8.3k★</code> &nbsp;—&nbsp; 1 merged &nbsp;<i>(click to expand)</i></summary>
 
-*371 merged across 31 libraries the AI/ML and Python world runs on — more PRs landing over time.*
+| PR | Contribution |
+|---|---|
+| [#1369](https://github.com/lmcinnes/umap/pull/1369) | Correctness: `fit`, `transform` and `update` kept a `csr_array`, `csc_array` or `coo_array` as it was, and the sparse code then failed in numba with a `TypingError`, while the same data as a `csr_matrix` worked; the validated sparse input is now converted to a `csr_matrix` at the three `check_array(accept_sparse="csr")` sites (merged by lmcinnes) |
+
+</details>
+
+> 🔄 **In review — 66 open PRs:** fpdf2 14 · marko 6 · svglib 6 · typeguard 5 · fonttools 3 · doctr 2 · evaluate 2 · joblib 2 · mistune 2 · narwhals 2 · pdfannots 2 · pygments 2 · pypdf 2 · OCRmyPDF · babel · camelot · charset_normalizer · distlib · imagehash · kokoro-onnx · mteb · odfpy · pikepdf · pyelftools · python-jose · python-markdown2 · ragas · sentencepiece · urllib3 — [see them all](https://github.com/pulls?q=is%3Apr%20is%3Aopen%20archived%3Afalse%20author%3ARavSinghChandan%20-user%3ARavSinghChandan)
+
+*372 merged across 32 libraries the AI/ML and Python world runs on — more PRs landing over time.*
 
 </div>
 

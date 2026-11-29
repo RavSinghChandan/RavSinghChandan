@@ -26,9 +26,13 @@
 
 <div align="center">
 
-<a href="https://www.iitp.ac.in/"><img src="./assets/iitp-logo.png" height="72" alt="IIT Patna" /></a>
+<a href="https://www.iitp.ac.in/"><img src="./assets/iitp-logo.png" height="130" alt="IIT Patna" /></a>
 
-**M.S. in Artificial Intelligence & Cyber Security, [IIT Patna](https://www.iitp.ac.in/)** &nbsp;·&nbsp; Pursuing · From Jan 2027
+<h2>🎓 M.S. in Artificial Intelligence &amp; Cyber Security</h2>
+
+<h3><a href="https://www.iitp.ac.in/">Indian Institute of Technology Patna</a></h3>
+
+[![Enrolled](https://img.shields.io/badge/ENROLLED-FROM_JAN_2027-0071e3?style=for-the-badge&labelColor=1d1d1f)](https://www.iitp.ac.in/)
 
 </div>
 

@@ -43,7 +43,7 @@
 
 ### How It All Connects
 
-<img src="./assets/buckyball.svg" width="560" alt="A rotating buckminsterfullerene — 60 vertices, 90 bonds, 12 pentagons and 20 hexagons — carrying my 372 merged open-source pull requests as glowing atoms" />
+<img src="./assets/buckyball.svg" width="560" alt="A rotating buckminsterfullerene — 60 vertices, 90 bonds, 12 pentagons and 20 hexagons — carrying my 376 merged open-source pull requests as glowing atoms" />
 
 <sub>Every merged PR, carried on a C<sub>60</sub> buckyball. Real geometry: 60 vertices, 90 bonds, 12 pentagons, 20 hexagons.<br/><a href="https://chandan-kumar-ai-engineer.vercel.app/#graph">Spin the interactive version on my portfolio →</a></sub>
 
@@ -111,6 +111,8 @@
   <a href="https://github.com/BrianPugh/cyclopts/pull/1097"><img src="./assets/cyclopts-logo.png" height="46" alt="Cyclopts" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/lmcinnes/umap/pull/1369"><img src="./assets/umap-logo.png" height="46" alt="UMAP" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/agronholm/typeguard/pull/576"><img src="./assets/typeguard-logo.svg" height="46" alt="typeguard" /></a>
 </p>
 
 [![joblib](https://img.shields.io/badge/✓_MERGED-joblib%2Fjoblib_(4.1k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joblib/joblib/pull/1812)
@@ -144,10 +146,11 @@
 [![sentencepiece](https://img.shields.io/badge/✓_MERGED-google%2Fsentencepiece_(12.2k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/google/sentencepiece/pull/1393)
 [![cyclopts](https://img.shields.io/badge/✓_MERGED-BrianPugh%2Fcyclopts_(1.3k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BrianPugh/cyclopts/pull/1097)
 [![umap](https://img.shields.io/badge/✓_MERGED-lmcinnes%2Fumap_(8.3k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lmcinnes/umap/pull/1369)
+[![typeguard](https://img.shields.io/badge/✓_MERGED-agronholm%2Ftypeguard_(1.8k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/agronholm/typeguard/pull/576)
 
-**Merged per month (2026):** Jul **3** · Aug **45** · Sep **18** · Oct **116** · Nov **190** 🏆 <sub>(new record — beat October)</sub>
+**Merged per month (2026):** Jul **3** · Aug **45** · Sep **18** · Oct **116** · Nov **194** 🏆 <sub>(new record — beat October)</sub>
 
-**372 merged pull requests across 32 libraries.** Grouped by project — click any row to expand.
+**376 merged pull requests across 33 libraries.** Grouped by project — click any row to expand.
 
 | Library | Merged | Focus |
 |---|---|---|
@@ -183,6 +186,7 @@
 | [google/sentencepiece](https://github.com/google/sentencepiece) `12.2k★` | **1** | Path-like arguments in the Python wrapper |
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) `1.3k★` | **1** | Invalid Decimal and Fraction input as a coercion error |
 | [lmcinnes/umap](https://github.com/lmcinnes/umap) `8.3k★` | **1** | Scipy sparse array input |
+| [agronholm/typeguard](https://github.com/agronholm/typeguard) `1.8k★` | **4** | Run-time checking of collection and regex annotations |
 
 <details>
 <summary><b>py-pdf/pypdf</b> &nbsp;<code>10.3k★</code> &nbsp;—&nbsp; 87 merged &nbsp;<i>(click to expand)</i></summary>
@@ -803,9 +807,21 @@
 
 </details>
 
-> 🔄 **In review — 66 open PRs:** fpdf2 14 · marko 6 · svglib 6 · typeguard 5 · fonttools 3 · doctr 2 · evaluate 2 · joblib 2 · mistune 2 · narwhals 2 · pdfannots 2 · pygments 2 · pypdf 2 · OCRmyPDF · babel · camelot · charset_normalizer · distlib · imagehash · kokoro-onnx · mteb · odfpy · pikepdf · pyelftools · python-jose · python-markdown2 · ragas · sentencepiece · urllib3 — [see them all](https://github.com/pulls?q=is%3Apr%20is%3Aopen%20archived%3Afalse%20author%3ARavSinghChandan%20-user%3ARavSinghChandan)
+<details>
+<summary><b>agronholm/typeguard</b> &nbsp;<code>1.8k★</code> &nbsp;—&nbsp; 4 merged &nbsp;<i>(click to expand)</i></summary>
 
-*372 merged across 32 libraries the AI/ML and Python world runs on — more PRs landing over time.*
+| PR | Contribution |
+|---|---|
+| [#576](https://github.com/agronholm/typeguard/pull/576) | Correctness: Pattern and Match had no checker, so the str or bytes argument was ignored: re.compile(b'x') passed as Pattern[str], and a compiled pattern passed as Match[str]. The checker now verifies the kind of object and the str or bytes flavour the pattern was compiled from. Merged by jaraco. |
+| [#575](https://github.com/agronholm/typeguard/pull/575) | Correctness: Counter had no checker registered, so a plain dict passed as Counter[str] and Counter({1: 2}) passed as Counter[str] too. Counter gets its own checker with a single key argument, since its values are always counts and not the two arguments check_mapping unpacks. Merged by jaraco. |
+| [#574](https://github.com/agronholm/typeguard/pull/574) | Correctness: ChainMap, defaultdict and OrderedDict had no checkers registered, so their key and value types were dropped, and a plain dict passed as OrderedDict[str, int] or as a DefaultDict. The concrete types are now looked up through check_mapping, which already covers the contents, so one code path serves all three. Merged by jaraco. |
+| [#573](https://github.com/agronholm/typeguard/pull/573) | Correctness: KeysView, ValuesView and ItemsView had no checkers, so their arguments were dropped and d.items() passed as ItemsView[int, str], the exact reverse of the real types. The views are now checked element by element like the other collections, and ItemsView reports the key and the value separately as check_mapping does. Merged by jaraco. |
+
+</details>
+
+> 🔄 **In review — 63 open PRs:** fpdf2 14 · marko 6 · svglib 6 · fonttools 3 · doctr 2 · evaluate 2 · joblib 2 · mistune 2 · narwhals 2 · pdfannots 2 · pygments 2 · pypdf 2 · OCRmyPDF · babel · camelot · charset_normalizer · distlib · imagehash · kokoro-onnx · mteb · odfpy · pikepdf · pyelftools · python-jose · python-markdown2 · ragas · sentencepiece · typeguard · umap · urllib3 — [see them all](https://github.com/pulls?q=is%3Apr%20is%3Aopen%20archived%3Afalse%20author%3ARavSinghChandan%20-user%3ARavSinghChandan)
+
+*376 merged across 33 libraries the AI/ML and Python world runs on — more PRs landing over time.*
 
 </div>
 

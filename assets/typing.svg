@@ -5,7 +5,7 @@
 <clipPath id="c2"><rect x="202.0" y="0" width="0" height="56"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" values="0;0;502;502;0;0" keyTimes="0;0.5000;0.6000;0.7280;0.7285;1"/></rect></clipPath>
 <clipPath id="c3"><rect x="14.5" y="0" width="0" height="56"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" values="0;0;877;877;0;0" keyTimes="0;0.7500;0.8500;0.9780;0.9785;1"/></rect></clipPath>
 </defs>
-<style>text{font-family:'SFMono-Regular','Fira Code',Menlo,Consolas,monospace;font-weight:700;font-size:22px;fill:#0071e3}</style>
+<style>text{font-family:'SFMono-Regular','Fira Code',Menlo,Consolas,monospace;font-weight:700;font-size:22px;fill:#3c8f1f}</style>
 <text x="450.0" y="36" text-anchor="middle" textLength="255" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">Agentic AI Engineer</text>
 <text x="450.0" y="36" text-anchor="middle" textLength="496" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">I take AI from problem to production.</text>
 <text x="450.0" y="36" text-anchor="middle" textLength="496" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">Cyber Team · Deloitte USI · Bengaluru</text>

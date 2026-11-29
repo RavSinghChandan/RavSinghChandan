@@ -252,7 +252,7 @@ def footer():
     b.append(f'<path d="M36 {h-44}H{W-36}" stroke="{LINE}"/>' + T(36, h - 18, "© 2026 Chandan Kumar · Bengaluru, India", 12.5, MUTED))
     css = (".blink{animation:blink 1.6s ease-in-out infinite}@keyframes blink{50%{opacity:.25}}"
            ".draw{animation:draw 5s ease-in-out infinite alternate}@keyframes draw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}")
-    defs = f'<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{GREEN}"/><stop offset="0.6" stop-color="{TEAL}"/><stop offset="1" stop-color="{BLUE}"/></linearGradient>'
+    defs = f'<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{GREEN}"/><stop offset="0.6" stop-color="{TEAL}"/><stop offset="1" stop-color="#1F7A0B"/></linearGradient>'
     write("footer.svg", svg(W, h, "\n".join(b), "Footer: Chandan Kumar, Software Engineer II at Deloitte USI, IIT Patna M.S., open to roles", css, defs))
 
 

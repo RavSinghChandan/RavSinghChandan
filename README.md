@@ -36,12 +36,6 @@
 
 <div align="center">
 
-<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="./assets/banners/01-products.svg" width="880" alt="Step 1 of 3: My Products" /></a>
-
-</div>
-
-<div align="center">
-
 <img src="./assets/heads/projects.svg" width="880" alt="Projects: Systems I have built" />
 
 </div>
@@ -86,12 +80,6 @@
 
 <div align="center">
 
-<a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/banners/02-proof.svg" width="880" alt="Step 2 of 3: Proof in Numbers" /></a>
-
-</div>
-
-<div align="center">
-
 <img src="./assets/heads/proof.svg" width="880" alt="Engineering Proof" />
 
 </div>
@@ -103,22 +91,11 @@
 </p>
 <p align="center">
 <a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/proof/fast.svg" width="284" alt="Fast: 78s to 4s" /></a>
-<a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/proof/affordable.svg" width="284" alt="Affordable: cost per AI analysis" /></a>
-<a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/proof/safe.svg" width="284" alt="Safe: 0 made-up commands" /></a>
-</p>
-<p align="center">
 <a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/proof/secure.svg" width="284" alt="Secure: G1 to G5 guardrails" /></a>
 <a href="https://github.com/RavSinghChandan/ai-engineer"><img src="./assets/proof/reliable.svg" width="284" alt="Reliable: 637 tests" /></a>
-<a href="https://aurawithrav.com"><img src="./assets/proof/orchestrated.svg" width="284" alt="Orchestrated: 18+ agents" /></a>
 </p>
 
 ---
-
-<div align="center">
-
-<a href="https://chandan-kumar-ai-engineer.vercel.app/#opensource"><img src="./assets/banners/05-open-source.svg" width="880" alt="Step 3 of 3: Open Source" /></a>
-
-</div>
 
 <div align="center">
 

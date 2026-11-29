@@ -107,18 +107,19 @@ GLYPH = {
 NODE_COL = ["#00c8c8", "#8aa4ff", "#ffb347", "#8be04e", "#c084fc", "#f472b6", "#facc15"]
 
 
-def banner(step, lines, c1, c2, fname):
+def banner(step, lines, c1, c2, fname, total=7, glyph=None):
     h = 210
-    pts = [(480 + i * 58, 158 - [0, 10, 18, 34, 38, 50, 58][i]) for i in range(7)]
+    rise = [0, 10, 18, 34, 38, 50, 58]
+    pts = [(480 + i * (348 / (total - 1)), 158 - rise[round(i * 6 / (total - 1))]) for i in range(total)]
     path = smooth(pts)
     body = [f'<rect width="{W}" height="{h}" rx="16" fill="url(#bg)"/>',
             f'<rect x="0.5" y="0.5" width="{W-1}" height="{h-1}" rx="16" fill="none" stroke="#fff" stroke-opacity="0.18"/>',
             f'<text x="880" y="168" font-size="170" font-weight="800" font-family="{SANS}" text-anchor="end" fill="none" '
             f'stroke="#fff" stroke-opacity="0.16" stroke-width="2">0{step}</text>',
             f'<rect x="32" y="34" width="104" height="30" rx="15" fill="#fff" fill-opacity="0.92"/>',
-            T(84, 54, f"Step {step} / 7", 14, "#111", 700, "middle"),
+            T(84, 54, f"Step {step} / {total}", 14, "#111", 700, "middle"),
             f'<circle cx="64" cy="118" r="28" fill="#fff" fill-opacity="0.12" stroke="#fff" stroke-opacity="0.45" stroke-width="2"/>',
-            f'<g transform="translate(64 118)">{GLYPH.get(step, GLYPH[5])}</g>']
+            f'<g transform="translate(64 118)">{GLYPH.get(glyph or step, GLYPH[5])}</g>']
     for i, ln in enumerate(lines):
         body.append(T(112, 112 + i * 46 - (len(lines) - 1) * 22, ln, 40, "#fff", 800))
     body.append(f'<path d="{path}" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="2.4" stroke-dasharray="3 7" '
@@ -126,7 +127,7 @@ def banner(step, lines, c1, c2, fname):
     for i, (x, y) in enumerate(pts):
         cur = (i + 1) == step
         r = 11 if not cur else 14
-        body.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{NODE_COL[i]}" stroke="#111" stroke-width="2.4"/>')
+        body.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{NODE_COL[i % 7]}" stroke="#111" stroke-width="2.4"/>')
         body.append(T(x, y + 4.5, str(i + 1), 12, "#111", 800, "middle"))
         if cur:
             body.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="14" fill="none" stroke="#fff" stroke-width="2" class="pulse"/>')
@@ -140,7 +141,7 @@ def banner(step, lines, c1, c2, fname):
            ".wave{transform-box:fill-box;transform-origin:left center;animation:wave 2.4s ease-in-out infinite}"
            "@keyframes wave{50%{transform:skewY(-8deg)}}")
     defs = f'<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient>'
-    write(f"banners/{fname}.svg", svg(W, h, "\n".join(body), f"Step {step} of 7: {' '.join(lines)}", css, defs))
+    write(f"banners/{fname}.svg", svg(W, h, "\n".join(body), f"Step {step} of {total}: {' '.join(lines)}", css, defs))
 
 
 # ───────────────────────────── project cards ─────────────────────────────
@@ -285,7 +286,10 @@ def proof():
            "@keyframes grow2{0%,30%{transform:scaleX(0)}60%,100%{transform:scaleX(.05)}}"
            ".tick{animation:tick 3s ease-in-out infinite}@keyframes tick{0%,100%{opacity:.35}30%{opacity:1}}"
            ".guard{animation:guard 2.5s ease-in-out infinite}@keyframes guard{0%,100%{stroke-opacity:.3}20%{stroke-opacity:1;stroke-width:2.4}}")
-    write("proof.svg", svg(W, round(h * 0.97) + 2, f'<g transform="translate(14 1) scale(0.97)">{"".join(cards)}</g>', "Engineering proof: nine numbers from shipped AI products", css))
+    names = ["live", "integrated", "trusted", "fast", "affordable", "safe", "secure", "reliable", "orchestrated"]
+    for n, c in zip(names, cards):
+        c = re.sub(r'^<g transform="translate\([^)]*\)">', "<g>", c)
+        write(f"proof/{n}.svg", svg(cw, ch, c, f"Engineering proof: {n}", css))
 
 
 # ───────────────────────────── stack ─────────────────────────────
@@ -339,7 +343,9 @@ def stack():
     css = (".dash{animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-16}}"
            ".hl{animation:hl 3.2s ease-in-out infinite}@keyframes hl{0%,100%{stroke-opacity:.45;fill:#000}20%{stroke-opacity:1;fill:#14260b}}"
            ".tick{animation:tick 3.6s ease-in-out infinite}@keyframes tick{0%,100%{opacity:.35}25%{opacity:1}}")
-    write("stack.svg", svg(W, h, f'<g transform="translate(4 0)">{"".join(out)}</g>', "Stack: agentic AI, enterprise integration, production engineering, AI security", css))
+    for n, c in zip(["agentic-ai", "enterprise", "production", "security"], out):
+        c = re.sub(r'^<g transform="translate\([^)]*\)">', "<g>", c)
+        write(f"stack/{n}.svg", svg(cw, ch, c, f"Stack: {n}", css))
 
 
 # ───────────────────────────── how I work ─────────────────────────────
@@ -388,62 +394,50 @@ JOBS = [
 
 
 def experience():
-    strip_h = 128
-    names = [("Flyboard", "Aug 2022"), ("Texala", "May 2023"), ("Nexsys · Accelya", "Dec 2023"), ("Infosys", "Nov 2025"), ("Deloitte", "NOW")]
-    cw = W / 5
-    s = [f'<rect width="{W}" height="{strip_h}" rx="10" fill="{CARD}" stroke="{LINE}"/>']
-    for i, (n, d) in enumerate(names):
-        x = i * cw
-        cur = i == 4
-        if cur:
-            s.append(f'<rect x="{x+1}" y="1" width="{cw-2}" height="{strip_h-2}" rx="9" fill="url(#now)" stroke="{GREEN}" stroke-opacity="0.6" class="nowbox"/>')
-        s.append(f'<rect x="{x+cw/2-24}" y="18" width="48" height="48" rx="10" fill="#111" stroke="{GREEN if cur else LINE}"/>')
-        s.append(T(x + cw / 2, 49, n[0], 22, GREEN if cur else MUTED, 800, "middle"))
-        s.append(T(x + cw / 2, 88, n, 13, "#ededed", 700, "middle"))
-        s.append(T(x + cw / 2, 110, d, 11, GREEN if cur else MUTED, 600, "middle", True))
-        if i < 4:
-            s.append(T(x + cw, 52, "›", 22, DIM, 400, "middle"))
-    y = strip_h + 28
-    s.append(f'<path d="M24 {y+10}V{y+len(JOBS)*150-30}" stroke="{GREEN}" stroke-opacity="0.35" stroke-width="2"/>')
-    for k, (co, role, dates, dur, bl, cur, frac) in enumerate(JOBS):
-        yy = y + k * 150
-        s.append(f'<circle cx="24" cy="{yy+28}" r="6" fill="{GREEN if cur else "#1a1a1a"}" stroke="{GREEN}" stroke-width="2" {(chr(99)+"lass=\"blink\"") if cur else ""}/>')
-        s.append(f'<rect x="52" y="{yy}" width="{W-52}" height="132" rx="10" fill="{CARD}" stroke="{GREEN if cur else LINE}"/>')
-        if cur:
-            s.append(f'<rect x="52" y="{yy}" width="4" height="132" rx="2" fill="{GREEN}"/>')
-        s.append(T(76, yy + 36, co, 19, "#fff", 800))
-        if cur:
-            cx = 76 + len(co) * 10.8 + 12
-            s.append(f'<rect x="{cx:.0f}" y="{yy+20}" width="78" height="22" rx="11" fill="{GREEN}" fill-opacity="0.2" stroke="{GREEN}"/>')
-            s.append(T(cx + 39, yy + 35, "● Current", 11, GREEN, 700, "middle", True))
-        s.append(T(W - 22, yy + 34, dates, 12.5, MUTED, 400, "end", True))
-        s.append(T(76, yy + 58, role, 13, MUTED))
-        s.append(f'<rect x="76" y="{yy+72}" width="{W-76-130}" height="5" rx="2.5" fill="#1a1a1a"/>'
-                 f'<rect x="76" y="{yy+72}" width="{(W-76-130)*frac:.0f}" height="5" rx="2.5" fill="{GREEN}" class="bar" style="animation-delay:{k*0.2}s"/>')
-        s.append(T(W - 22, yy + 80, dur, 12, MUTED, 400, "end", True))
-        for j, b in enumerate(bl):
-            s.append(f'<circle cx="82" cy="{yy+100+j*20}" r="2.6" fill="{GREEN}"/>' + T(94, yy + 104 + j * 20, b, 14, "#d9d9d9"))
-    h = y + len(JOBS) * 150 - 6
+    strip = [("flyboard", "Flyboard", "Aug 2022"), ("texala", "Texala", "May 2023"), ("nexsys", "Nexsys · Accelya", "Dec 2023"),
+             ("infosys", "Infosys", "Nov 2025"), ("deloitte", "Deloitte", "NOW")]
+    defs = f'<linearGradient id="now" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{GREEN}" stop-opacity="0.22"/><stop offset="1" stop-color="{GREEN}" stop-opacity="0"/></linearGradient>'
     css = (".bar{transform-box:fill-box;transform-origin:left;animation:bar 1.4s ease-out}@keyframes bar{from{transform:scaleX(0)}}"
            ".blink{animation:blink 1.6s ease-in-out infinite}@keyframes blink{50%{opacity:.3}}"
            ".nowbox{animation:nb 3s ease-in-out infinite}@keyframes nb{50%{stroke-opacity:1}}")
-    defs = f'<linearGradient id="now" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{GREEN}" stop-opacity="0.22"/><stop offset="1" stop-color="{GREEN}" stop-opacity="0"/></linearGradient>'
-    write("experience.svg", svg(W, h, "\n".join(s), "Experience: Flyboard, Texala, Nexsys, Infosys, Deloitte USI", css, defs))
-
+    for i, (key, n, d) in enumerate(strip):
+        cur = key == "deloitte"
+        b = [f'<rect x="0.5" y="0.5" width="179" height="127" rx="10" fill="{CARD}" stroke="{GREEN if cur else LINE}" {"class=" + chr(34) + "nowbox" + chr(34) if cur else ""}/>']
+        if cur:
+            b.append('<rect x="1" y="1" width="178" height="126" rx="9" fill="url(#now)"/>')
+        b.append(f'<rect x="66" y="16" width="48" height="48" rx="10" fill="#111" stroke="{GREEN if cur else LINE}"/>')
+        b.append(T(90, 47, n[0], 22, GREEN if cur else MUTED, 800, "middle"))
+        b.append(T(90, 88, n, 13, "#ededed", 700, "middle"))
+        b.append(T(90, 110, d, 11, GREEN if cur else MUTED, 600, "middle", True))
+        write(f"experience/strip-{key}.svg", svg(180, 128, "".join(b), f"{n}, {d}", css, defs))
+    keys = ["deloitte", "infosys", "nexsys", "texala", "flyboard"]
+    for k, (co, role, dates, dur, bl, cur, frac) in enumerate(JOBS):
+        s_ = [f'<path d="M24 0V150" stroke="{GREEN}" stroke-opacity="0.35" stroke-width="2"/>',
+              f'<circle cx="24" cy="28" r="6" fill="{GREEN if cur else "#1a1a1a"}" stroke="{GREEN}" stroke-width="2" {"class=" + chr(34) + "blink" + chr(34) if cur else ""}/>',
+              f'<rect x="52" y="0" width="{W-52}" height="132" rx="10" fill="{CARD}" stroke="{GREEN if cur else LINE}"/>']
+        if cur:
+            s_.append(f'<rect x="52" y="0" width="4" height="132" rx="2" fill="{GREEN}"/>')
+        s_.append(T(76, 36, co, 19, "#fff", 800))
+        if cur:
+            cx = 76 + len(co) * 10.8 + 12
+            s_.append(f'<rect x="{cx:.0f}" y="20" width="78" height="22" rx="11" fill="{GREEN}" fill-opacity="0.2" stroke="{GREEN}"/>' + T(cx + 39, 35, "● Current", 11, GREEN, 700, "middle", True))
+        s_.append(T(W - 22, 34, dates, 12.5, MUTED, 400, "end", True))
+        s_.append(T(76, 58, role, 13, MUTED))
+        s_.append(f'<rect x="76" y="72" width="{W-76-130}" height="5" rx="2.5" fill="#1a1a1a"/>'
+                  f'<rect x="76" y="72" width="{(W-76-130)*frac:.0f}" height="5" rx="2.5" fill="{GREEN}" class="bar" style="animation-delay:{k*0.2}s"/>')
+        s_.append(T(W - 22, 80, dur, 12, MUTED, 400, "end", True))
+        for j, b_ in enumerate(bl):
+            s_.append(f'<circle cx="82" cy="{100+j*20}" r="2.6" fill="{GREEN}"/>' + T(94, 104 + j * 20, b_, 14, "#d9d9d9"))
+        write(f"experience/job-{keys[k]}.svg", svg(W, 150, "".join(s_), f"{co}: {role}, {dates}", css, defs))
 
 def main():
-    banner(1, ["My Products"], "#0b5f5a", "#14a89b", "01-products")
-    banner(2, ["Proof in Numbers"], "#2d2478", "#5b4bd6", "02-proof")
-    banner(3, ["My Work", "Experience"], "#c2410c", "#7c2d12", "03-experience")
-    banner(4, ["How I Work"], "#1f5f12", "#3c8f1f", "04-how-i-work")
-    banner(5, ["Open Source"], "#14407a", "#2b7bd1", "05-open-source")
-    files = [project_card(p) for p in DATA["projects"]]
+    banner(1, ["My Products"], "#0b5f5a", "#14a89b", "01-products", 3)
+    banner(2, ["Proof in Numbers"], "#2d2478", "#5b4bd6", "02-proof", 3)
+    banner(3, ["Open Source"], "#14407a", "#2b7bd1", "05-open-source", 3, 5)
+    files = [project_card(p) for p in DATA["projects"] if p["num"] in ("01", "02")]
     with open(os.path.join(HERE, "projects_manifest.json"), "w") as fh:
         json.dump(files, fh)
     proof()
-    stack()
-    how_i_work()
-    experience()
 
 
 if __name__ == "__main__":

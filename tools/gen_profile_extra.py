@@ -258,12 +258,9 @@ def footer():
 
 # ───────────────────────────── section heads ─────────────────────────────
 HEADS = {
-    "projects": ("PROJECTS", "Systems I've Built", "9 systems · 3 live in production"),
+    "projects": ("PROJECTS", "Systems I've Built", "Two flagship AI platforms"),
     "proof": ("PROOF", "Engineering Proof", "every number is measured on the live products"),
-    "experience": ("CAREER", "Experience", "Next → Forward Deployed Engineering"),
-    "how": ("HOW I WORK", "Problem to Production", "five steps, a number behind each, and the stack that runs them"),
     "opensource": ("OPEN SOURCE", "Open Source", "%d merged PRs · %s" % (MERGED, TOP_LIBS)),
-    "contact": ("GET IN TOUCH", "Let's Build Something Real", "Hiring? Let's talk."),
 }
 
 
@@ -284,13 +281,8 @@ def section_heads():
 
 def main():
     section_heads()
-    banner(6, ["My Story"], "#8b1a4f", "#c23a74", "06-story")
-    banner(7, ["Contact Me"], "#b45309", "#7c2d12", "07-contact")
-    hero()
     oss_stats()
     txtai()
-    story()
-    contact_cards()
     footer()
 
 

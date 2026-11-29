@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="88" viewBox="0 0 284 88" role="img" aria-label="Github: RavSinghChandan">
+<title>Github: RavSinghChandan</title>
+<defs></defs>
+<style>.glow{stroke-opacity:0;animation:gl 4s ease-in-out infinite}@keyframes gl{50%{stroke-opacity:.55}}</style>
+<rect x="0.5" y="0.5" width="283" height="87" rx="10" fill="#0b0b0b" stroke="#242424" />
+<rect x="18" y="22" width="44" height="44" rx="10" fill="#0e0e0e" stroke="#e6e6e6" stroke-opacity="0.6"/>
+<text x="40.0" y="51.0" font-size="17" fill="#e6e6e6" font-weight="800" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >GH</text>
+<text x="78.0" y="40.0" font-size="10.5" fill="#a7a8aa" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" letter-spacing="1.4">GITHUB</text>
+<text x="78.0" y="62.0" font-size="14.5" fill="#f2f2f2" font-weight="600" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >RavSinghChandan</text>
+<rect x="0.5" y="0.5" width="283" height="87" rx="10" fill="none" stroke="#e6e6e6" class="glow"/>
+</svg>

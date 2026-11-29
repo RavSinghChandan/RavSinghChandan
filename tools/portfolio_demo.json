@@ -1,0 +1,263 @@
+{
+ "09": [
+  {
+   "img": "poultry-step1-welcome.png",
+   "label": "☸️ Step 1 — Every flow is a chakra",
+   "caption": "The welcome page: getting access is four steps around one wheel, and each tool shows its own steps, in Bengali, Hindi or English."
+  },
+  {
+   "img": "poultry-step2-admin.png",
+   "label": "🔑 Step 2 — I approve, the farm gets a key",
+   "caption": "A farm registers. On the owner page, I approve it and get a signed tenant key, a username and a one-click sign-in link to send on WhatsApp."
+  },
+  {
+   "img": "poultry-step3-count.png",
+   "label": "📷 Step 3 — Signed in, ready to count",
+   "caption": "The farm is signed in under its own name. The chakra shows step 1 of the count: take a photo or a video of the shed."
+  },
+  {
+   "img": "poultry-step4-counted.png",
+   "label": "🐔 Step 4 — Every bird boxed",
+   "caption": "YOLO11 on the CPU finds each bird, marks it clear or uncertain, gives a likely range, and the farmer confirms the number that is kept."
+  },
+  {
+   "img": "poultry-step5-feed.png",
+   "label": "🌾 Step 5 — Feed from a published table",
+   "caption": "The exact ration for the birds' age, with protein, energy and kilograms for today, each traced to NRC and BIS standards."
+  }
+ ],
+ "08": [
+  {
+   "img": "aaina-step1-home.png",
+   "label": "🪞 Step 1 — Eight steps, one chakra",
+   "caption": "The landing page: the consultation is eight steps around one wheel, and each step fills in as you go."
+  },
+  {
+   "img": "aaina-step2-photo.png",
+   "label": "📏 Step 2 — Measured on your phone",
+   "caption": "One selfie. MediaPipe finds 478 face points on the device and measures face shape, hair color and length; the photo is never stored."
+  },
+  {
+   "img": "aaina-step3-agents.png",
+   "label": "⚙️ Step 3 — Seven agents at work",
+   "caption": "Spin the chakra: the profile, haircut, hair-care and face-care agents run as a DAG, each one lighting up as it finishes."
+  },
+  {
+   "img": "aaina-step4-looks.png",
+   "label": "✂️ Step 4 — Three cuts that suit you",
+   "caption": "Your real photo next to the three best cuts, each drawn in your face shape, skin tone, hair color and beard, with why it suits you."
+  },
+  {
+   "img": "aaina-step5-routines.png",
+   "label": "🗓️ Step 5 — Routines and a calendar",
+   "caption": "Hair and face routines and a care calendar, written by DeepSeek and checked against a schema before they reach you."
+  }
+ ],
+ "01": [
+  {
+   "img": "aura-step1-login.png",
+   "label": "🔐 Step 1 — Login Page",
+   "caption": "The Aura with Rav sign-in page. It has secure JWT login, with tabs to sign in, create an account or use a one-time code (OTP)."
+  },
+  {
+   "img": "aura-step2-credentials.png",
+   "label": "✏️ Step 2 — Enter Credentials",
+   "caption": "The admin email (admin@aura.local) and password are filled in. One click on Sign In starts the session."
+  },
+  {
+   "img": "aura-step3-form-empty.png",
+   "label": "📋 Step 3 — Birth Profile Form",
+   "caption": "After sign-in, the AI form opens. You enter your name, date of birth, place of birth and a question. Five reading modules use these details."
+  },
+  {
+   "img": "aura-step4-form-filled.png",
+   "label": "✅ Step 4 — Form Filled",
+   "caption": "A sample profile: Chandan Kumar, 15/08/1990, Patna, Bihar, India. The question is \"Will my career in AI engineering grow in 2026?\" and the \"Laser Sharp\" report style is chosen."
+  },
+  {
+   "img": "aura-step5-reading-started.png",
+   "label": "🤖 Step 5 — AI Review (Findings)",
+   "caption": "The agents finish their work. The admin review panel lists what the AI found, tagged HIGH or MEDIUM priority. For example, numerology sees \"a growth-oriented and positive period\"."
+  },
+  {
+   "img": "aura-step7-review.png",
+   "label": "📊 Step 6 — Review & Approve",
+   "caption": "The admin review screen has Approve All and Generate Report buttons. Tabs for the agent log, raw JSON, astrology and translations show exactly what happened."
+  },
+  {
+   "img": "aura-step8-pipeline.png",
+   "label": "🔬 Step 7 — Agent Pipeline Graph",
+   "caption": "The live agent graph has 16 steps, including the user profile, the questions, the prompt style and the tenant persona. 3 of 7 optional features are on."
+  }
+ ],
+ "02": [
+  {
+   "img": "bench-step1-login.png",
+   "label": "🔐 Step 1 — Enterprise Login",
+   "caption": "Bench Resource Optimizer, an AI platform for HR teams. JWT sign-in has two roles, USER and ADMIN, and attack checks run from the very first request."
+  },
+  {
+   "img": "bench-step2-credentials.png",
+   "label": "✏️ Step 2 — Admin Signs In",
+   "caption": "The admin signs in with the user ID \"admin\" and a password. The sign-in token lasts 24 hours. No passwords are written into the code; they all come from settings."
+  },
+  {
+   "img": "bench-step3-upload.png",
+   "label": "📄 Step 3 — Upload Employee CV",
+   "caption": "Step 1 of 3: drag and drop a PDF resume. The AI pulls out skills, years of experience and seniority, all on the server. The file itself is deleted right away, and the G2 attack check is on."
+  },
+  {
+   "img": "bench-step4-mapping.png",
+   "label": "🎯 Step 4 — Role Mapping (Hybrid RAG)",
+   "caption": "Step 2: choose an open role. The AI compares the employee's skills with what the role needs, using a full hybrid search: FAISS, BM25, HyDE, CRAG and a reranker."
+  },
+  {
+   "img": "bench-step7-graph.png",
+   "label": "🤖 Step 5 — Agent Pipeline Graph",
+   "caption": "Four layers of security sit at the top: an attack guard, a hardened prompt, a leak check on the output and an audit log. The graph shows the flow: employee CV → role needs → security check → CV reader agent."
+  },
+  {
+   "img": "bench-step6-memory.png",
+   "label": "🧠 Step 6 — Episodic Memory",
+   "caption": "Module 4 shows the agent's memory: recent events, long-term memory and added context. Memory is saved in SQLite, so it survives restarts, and the agent remembers which roles you looked at last time."
+  },
+  {
+   "img": "bench-step8-admin.png",
+   "label": "🔒 Step 7 — HR Admin Knowledge Base",
+   "caption": "Private company training documents are split into pieces and indexed on the company's own servers with Hugging Face models. The LLM only sees skill names and short text pieces, never full CVs or personal data."
+  },
+  {
+   "img": "bench-step9-metrics.png",
+   "label": "📊 Step 8 — Production Metrics",
+   "caption": "Live production numbers: how long requests take, how often the cache helps (exact matches in under 1 ms, plus similar-meaning matches), how often each guardrail fires, the circuit breaker state, and how fast the first word streams back."
+  }
+ ],
+ "03": [
+  {
+   "img": "agentic-step1-workflow.png",
+   "label": "🎨 Step 1 — Workflow Builder Canvas",
+   "caption": "A drag-and-drop LangGraph canvas with the agents ready, including the Audience, Ad Copy, Budget Optimizer and Campaign agents. Auto-learning is on."
+  },
+  {
+   "img": "agentic-step2-demo-loaded.png",
+   "label": "⚡ Step 2 — Demo Campaign Loaded",
+   "caption": "One click loads a sample real estate campaign, \"Premium Residences Launch\", for the Skyline Heights brand, with a ₹50,000 budget on Google Ads. Every agent shows ✓ Completed."
+  },
+  {
+   "img": "agentic-step3-executing.png",
+   "label": "🤖 Step 3 — Agents Executing",
+   "caption": "LangGraph runs the agents one after another: Audience → Ad Copy → Budget Optimizer → Campaign. Each one does its job and shows ✓ Completed."
+  },
+  {
+   "img": "agentic-step4-dashboard.png",
+   "label": "📊 Step 4 — Campaign Dashboard",
+   "caption": "The campaign dashboard shows live numbers from the last run, on simulated Google Ads and Meta Ads. The LangGraph engine is running, with 5 agents ready and auto-learning on."
+  },
+  {
+   "img": "agentic-step5-learning.png",
+   "label": "🧠 Step 5 — Auto-Learning Engine",
+   "caption": "How auto-learning works: collect → compare → analyze → improve. Each run saves the campaign details and the agents' decisions. The system finds similar past campaigns, and a rule engine applies improvements on its own."
+  },
+  {
+   "img": "agentic-step6-config.png",
+   "label": "⚙️ Step 6 — Agent Config + LangGraph Flow",
+   "caption": "The campaign settings sit next to the live agent graph: name, type, brand, budget, audience and platform. You can turn auto-learning on or off, then run the workflow to start all the agents."
+  }
+ ],
+ "04": [
+  {
+   "img": "acf-step1-thumbnail.png",
+   "label": "🎨 Step 1 — AI-Designed Thumbnail",
+   "caption": "The thumbnail agent picks the headline, a small badge and the colors from the script and the creator's notes. Then it adds the creator's photo with Pillow. The result is a click-worthy YouTube thumbnail, made in seconds."
+  },
+  {
+   "img": "acf-step2-comparison.png",
+   "label": "📊 Step 2 — Content-Adaptive Diagram Slides",
+   "caption": "Every slide gets its own diagram, designed by the LLM from that slide's words. Here, the chunking section became a \"Fixed Size vs Semantic\" comparison. There is no fixed template."
+  },
+  {
+   "img": "acf-step3-flow.png",
+   "label": "🔀 Step 3 — A Different Diagram Every Slide",
+   "caption": "The retrieval section became a flow chart: Vector Search → Keyword Search → Rerank. Slides change exactly in time with the narration, which Kokoro reads. Kokoro is a free voice model that runs on the computer. Cost per video: only DeepSeek tokens."
+  },
+  {
+   "img": "acf-step4-avatar.png",
+   "label": "🧑‍💼 Step 4 — Optional Talking Avatar",
+   "caption": "Creator profiles let you choose who appears. With one photo, HeyGen's talking-photo mode shows the creator speaking the narration. Each profile has its own voice, avatar and photo, so adding a new person means adding a row, not changing code."
+  }
+ ],
+ "05": [
+  {
+   "img": "runbook-step1-dashboard.png",
+   "label": "📋 Step 1 — Command Center",
+   "caption": "The RunbookAI dashboard: 22 runbooks in 1 category (Kubernetes), with 3 severity levels (P1 to P3). It uses no RAG and no vectors, only SQL and a graph of which step depends on which."
+  },
+  {
+   "img": "runbook-step2-list.png",
+   "label": "📚 Step 2 — Runbooks Library",
+   "caption": "The 22 runbooks are labeled by source: [Official] Kubernetes docs collected from GitHub, next to the company's own runbooks. Each one shows its source, category, severity (P1, P2 or P3), number of steps, time needed and tags."
+  },
+  {
+   "img": "runbook-step3-detail.png",
+   "label": "🔧 Step 3 — Runbook Steps Detail",
+   "caption": "Numbered steps with the exact commands, the expected output, and notes like \"Depends on: step N\". This example clears a full etcd database: compact → defragment → turn off the NOSPACE alarm."
+  },
+  {
+   "img": "runbook-step4-ingest.png",
+   "label": "📥 Step 4 — Ingest New Runbook",
+   "caption": "Upload a PDF runbook. The system pulls out the steps, commands, severity and dependencies, and saves them straight into SQLite with links between the steps. No vectors are used."
+  },
+  {
+   "img": "runbook-step5-query-empty.png",
+   "label": "🔍 Step 5 — Query Interface",
+   "caption": "Describe any incident in plain English. SQL and the step graph find the right runbook, with no RAG. Examples include CrashLoopBackOff, PostgreSQL connection problems, an unstable network and a stuck CI/CD pipeline."
+  },
+  {
+   "img": "runbook-step6-query-typed.png",
+   "label": "⌨️ Step 6 — Incident Described",
+   "caption": "\"Kubernetes pods keep crashing after a deployment. We need to roll back now.\" This is a real-world P1 incident. The AI matches it to runbooks and checks the sources for conflicts."
+  },
+  {
+   "img": "runbook-step7-results.png",
+   "label": "✅ Step 7 — Results + Conflict Flag",
+   "caption": "A match: the [Official] HorizontalPodAutoscaler walkthrough. It is P2, a HIGH match, about 20 minutes and 8 steps, with ⚠️ 2 conflicts found. Tabs show a summary, the steps, the step graph and all sources."
+  },
+  {
+   "img": "runbook-step8-multi.png",
+   "label": "🔀 Step 8 — Multi-Runbook Reasoning",
+   "caption": "The multi-runbook page merges runbooks, finds conflicts between sources and handles incidents that need more than one runbook. It works across all 22 runbooks at once."
+  }
+ ],
+ "06": [
+  {
+   "img": "ua-step1-landing.png",
+   "label": "🚀 Step 1 — Landing: What It Is",
+   "caption": "The Universal Agent home page: \"One agent. Any domain. Any application. Configure once, plug in anywhere.\" It shows how to add the agent to FastAPI (3 lines of code) or to a web page (1 script tag), with live stats: 4 LLM providers, 3 lines to integrate and 20 tests passing."
+  },
+  {
+   "img": "ua-step2-widget-open.png",
+   "label": "💬 Step 2 — Widget Opens",
+   "caption": "The chat widget opens from the bottom-right corner. The header shows the agent's name, \"Aarav\", from config.yaml. One <script> tag adds the widget; no frontend framework is needed."
+  },
+  {
+   "img": "ua-step3-first-response.png",
+   "label": "🤖 Step 3 — First AI Response",
+   "caption": "The agent knows all 4 platforms well: AstroIntel (16 agents, G1–G5 guardrails), Bench (hybrid RAG, 222 tests), RunbookAI (SQL, no RAG) and Agentic Growth OS (auto-learning). One configured agent covers them all."
+  },
+  {
+   "img": "ua-step4-integration-response.png",
+   "label": "⚡ Step 4 — FastAPI Integration",
+   "caption": "The agent explains, live, how to add it to a FastAPI app. The answer comes from the LLM, guided by the persona and the facts in the YAML file. No answers are written into the code."
+  },
+  {
+   "img": "ua-step5-llm-providers.png",
+   "label": "🔌 Step 5 — Multi-LLM Support",
+   "caption": "The agent explains which LLMs it supports: Claude, GPT-4, Gemini, DeepSeek and Ollama. To switch, change one line in config.yaml, for example provider: \"claude\" → provider: \"openai\". No code changes are needed."
+  },
+  {
+   "img": "ua-step6-swagger.png",
+   "label": "📚 Step 6 — REST API (Swagger)",
+   "caption": "The full REST API is documented at /docs: POST /agent/chat sends a message and gets a reply, DELETE /agent/clear resets the chat, and GET /agent/health reports the status, model, tools and RAG state. Any frontend can call these directly."
+  }
+ ]
+}

@@ -1,0 +1,1070 @@
+{
+ "projects": [
+  {
+   "num": "01",
+   "accent": "purple",
+   "liveUrl": "https://aurawithrav.com",
+   "inProduction": true,
+   "title": "Aura with Rav",
+   "subtitle": "Live · aurawithrav.com",
+   "story": [
+    {
+     "k": "Problem",
+     "v": "People want numerology and astrology readings in plain language, without jargon, and they want to ask their own questions."
+    },
+    {
+     "k": "Constraint",
+     "v": "It is a public product: real sign-ups, untrusted input, AI cost and speed, and readings that must not make up facts."
+    },
+    {
+     "k": "Decision",
+     "v": "Angular on Vercel, and a Docker FastAPI + LangGraph backend on Render. Every reading passes security checks, expert agents, a fact check, a grammar check and a human approval before release."
+    },
+    {
+     "k": "Result",
+     "v": "Live at aurawithrav.com on its own domain, with HTTPS, sign-up and health monitoring. I own it end to end, from the first idea to keeping it running."
+    }
+   ],
+   "desc": "16 AI agents write a personal reading in 23 Indian languages.",
+   "github": "https://github.com/RavSinghChandan",
+   "tags": [
+    {
+     "label": "Python",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "LangGraph",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "DeepSeek LLM",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "Multi-Agent",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "Angular 17",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "JWT Auth",
+     "cls": "tag-green"
+    },
+    {
+     "label": "415 Tests",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "G1–G5 Guardrails",
+     "cls": "tag-red"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "16 agents working together without conflicts",
+     "s": "LangGraph runs the agents as a graph: each agent is a node, and the edges decide what runs next"
+    },
+    {
+     "p": "Multi-tenant SaaS — 3 roles (USER / ADMIN / SUPERADMIN)",
+     "s": "JWT Bearer + X-API-Key dual auth, role-based route guards, 76 auth tests"
+    },
+    {
+     "p": "Finding the right facts for spiritual questions",
+     "s": "Hybrid RAG with multi-query expansion, so unclear questions still find the right facts"
+    },
+    {
+     "p": "The AI making things up in sensitive predictions",
+     "s": "G1–G5 guardrails: rate limit, injection detection, PII filter, faithfulness gate"
+    },
+    {
+     "p": "Reports in 23 Indian languages",
+     "s": "Language-aware prompt templating + dynamic PDF rendering per locale"
+    },
+    {
+     "p": "Reliable tests that do not call the real LLM",
+     "s": "415 tests that finish in seconds, not minutes. They cover the full stack with a mock LLM and never fail at random"
+    }
+   ],
+   "permissions": {
+    "source": "fde/config.py → PERMISSION_MATRIX, checked by fde/permissions.py",
+    "note": "Default deny: anything not granted is refused, and every check is counted and logged. No agent can read a customer's email, phone or sign-in data.",
+    "rows": [
+     {
+      "who": "Question agent",
+      "human": false,
+      "read": [
+       "user question"
+      ],
+      "create": [
+       "normalized questions"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "5 domain agents",
+      "human": false,
+      "detail": "astrology, numerology, palmistry, tarot, vastu",
+      "read": [
+       "birth profile",
+       "normalized questions",
+       "module inputs"
+      ],
+      "create": [
+       "domain readings"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "Meta agent",
+      "human": false,
+      "detail": "never sees raw birth details",
+      "read": [
+       "domain readings"
+      ],
+      "create": [
+       "consolidated insights"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "Remedy agent",
+      "human": false,
+      "read": [
+       "consolidated insights"
+      ],
+      "create": [
+       "remedies"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "Admin review agent",
+      "human": false,
+      "read": [
+       "consolidated insights",
+       "remedies",
+       "past corrections"
+      ],
+      "create": [
+       "review draft"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "Holistic agent",
+      "human": false,
+      "detail": "the 14-chapter 360° report",
+      "read": [
+       "birth profile"
+      ],
+      "create": [
+       "review draft"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "Report agent",
+      "human": false,
+      "read": [
+       "review draft",
+       "remedies"
+      ],
+      "create": [
+       "final report"
+      ],
+      "update": [],
+      "approve": [],
+      "gate": "final report needs a human first"
+     },
+     {
+      "who": "Grammar agent",
+      "human": false,
+      "detail": "wording only, may not change facts",
+      "read": [
+       "final report"
+      ],
+      "create": [],
+      "update": [
+       "final report"
+      ],
+      "approve": []
+     },
+     {
+      "who": "Translation agent",
+      "human": false,
+      "read": [
+       "final report"
+      ],
+      "create": [
+       "translated report"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "Human reviewer",
+      "human": true,
+      "read": [
+       "everything"
+      ],
+      "create": [
+       "past corrections"
+      ],
+      "update": [
+       "review draft",
+       "final report"
+      ],
+      "approve": [
+       "final report"
+      ]
+     }
+    ]
+   },
+   "imgSrc": "project-aura.png"
+  },
+  {
+   "num": "08",
+   "accent": "green",
+   "liveUrl": "https://aaina-ai.vercel.app",
+   "inProduction": true,
+   "title": "Aaina",
+   "subtitle": "Live · aaina-ai.vercel.app",
+   "story": [
+    {
+     "k": "Problem",
+     "v": "Salons pick haircuts by guesswork, and customers cannot picture a cut on their own face before it is done."
+    },
+    {
+     "k": "Constraint",
+     "v": "A public app on free hosting: unknown visitors using a paid AI key, photo privacy, no GPU, and a server that sleeps when idle."
+    },
+    {
+     "k": "Decision",
+     "v": "Angular on Vercel, and a Docker FastAPI backend on Render. Seven agents run as a YAML-defined DAG with schema checks and rule-based fallbacks. Face shape is measured on the phone. Salons register, I approve them, and they sign in with a signed tenant key."
+    },
+    {
+     "k": "Result",
+     "v": "Live at aaina-ai.vercel.app in 11 languages. Tests against the live model found that it ignored a customer's dislikes in 3 of 15 consultations. The code now enforces that rule, and every check passes at 100% on each build."
+    }
+   ],
+   "desc": "AI mirror for salons: one selfie, three haircuts, a care plan.",
+   "github": "https://github.com/RavSinghChandan",
+   "tags": [
+    {
+     "label": "Python",
+     "cls": "tag-green"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-green"
+    },
+    {
+     "label": "DeepSeek LLM",
+     "cls": "tag-green"
+    },
+    {
+     "label": "Agent DAG harness",
+     "cls": "tag-green"
+    },
+    {
+     "label": "Angular 21",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "MediaPipe on-device",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Docker + Render",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "Multi-tenant auth",
+     "cls": "tag-red"
+    },
+    {
+     "label": "Evals in CI",
+     "cls": "tag-red"
+    },
+    {
+     "label": "55 Tests",
+     "cls": "tag-amber"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "New features without touching core code",
+     "s": "Agents, workflows and the intake form are YAML manifests; the engine runs any DAG in parallel"
+    },
+    {
+     "p": "An LLM recommending cuts that do not exist",
+     "s": "Answers are grounded in a style catalog with an audience filter, schema-checked, and fall back to rules"
+    },
+    {
+     "p": "The model ignoring \"never give me a fade\"",
+     "s": "Live evals caught it in 20% of answers; the catalog is now narrowed to what the customer allows before the model sees it, checked after, with one repair retry: 100%"
+    },
+    {
+     "p": "Knowing how the agents behave in production",
+     "s": "Ops panel: per agent step, how often the AI answer was kept, repaired or replaced, with p50 / p95 latency"
+    },
+    {
+     "p": "The text model cannot see the photo",
+     "s": "Face shape, hair color, length and beard are measured on the phone with MediaPipe and sent as data"
+    },
+    {
+     "p": "Many salons on one paid AI key",
+     "s": "Multi-tenant: register, owner approval, HMAC-signed tenant key + username; each salon isolated; daily caps; fails closed"
+    },
+    {
+     "p": "Photo privacy for real customers",
+     "s": "Explicit consent, measurement on the device, and the photo is never stored on the server"
+    },
+    {
+     "p": "Free hosting that sleeps when idle",
+     "s": "The app wakes the API as soon as someone lands, so it is ready by the last step"
+    }
+   ],
+   "imgSrc": "project-aaina.png"
+  },
+  {
+   "num": "09",
+   "accent": "amber",
+   "liveUrl": "https://poultry-360.vercel.app",
+   "inProduction": true,
+   "title": "Poultry 360",
+   "subtitle": "Live · poultry-360.vercel.app",
+   "story": [
+    {
+     "k": "Problem",
+     "v": "Small poultry farmers in India count birds by hand, guess the feed, and get advice that is not in their language and has no source."
+    },
+    {
+     "k": "Constraint",
+     "v": "Farmers use cheap phones in a shed and read Bengali or Hindi. The app is public, on free hosting, with a CPU-only vision model and a paid AI key."
+    },
+    {
+     "k": "Decision",
+     "v": "One Docker image on Render: FastAPI serves the API and the Angular app. A YOLO11 ONNX model counts birds from a photo or video on the CPU. Every feed number comes from a published table, and the AI only explains it. Farms register, I approve them, and they sign in with a signed tenant key."
+    },
+    {
+     "k": "Result",
+     "v": "Live at poultry-360.vercel.app in 13 Indian languages, with read-aloud. Tests on 40 farmer questions found that problem reports in Hinglish went to the wrong place (only 5 of 13 were right). I fixed that to 100%, and raised the guard against made-up feed numbers from 78% to 100%."
+    }
+   ],
+   "desc": "AI farm assistant: flock count, feed plans, health checks.",
+   "github": "https://github.com/RavSinghChandan/poultry-360",
+   "tags": [
+    {
+     "label": "Python",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "YOLO11 ONNX vision",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "DeepSeek LLM",
+     "cls": "tag-green"
+    },
+    {
+     "label": "Angular 17",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "13 Indian languages",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Docker + Render",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "Multi-tenant auth",
+     "cls": "tag-red"
+    },
+    {
+     "label": "Evals in CI",
+     "cls": "tag-red"
+    },
+    {
+     "label": "230 Tests",
+     "cls": "tag-amber"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "An AI telling a farmer a wrong feed number",
+     "s": "Numbers come only from NRC and BIS tables with the source shown; the LLM explains them and never originates one"
+    },
+    {
+     "p": "Counting birds without a GPU",
+     "s": "YOLO11n exported to ONNX runs on the CPU in one 630 MB image; video samples frames and reports the best one"
+    },
+    {
+     "p": "A count from the model that people trust blindly",
+     "s": "Every bird is boxed as clear or uncertain, a likely range is shown, and the farmer confirms the number that is recorded"
+    },
+    {
+     "p": "Farmers who do not read English",
+     "s": "13 Indian languages with read-aloud and picture-first screens; English first, each language falls back cleanly"
+    },
+    {
+     "p": "Farmers texting in Hinglish",
+     "s": "A router eval on English, Hindi and Hinglish questions runs in CI; it caught sick-flock reports sent to the chart path and fixed them"
+    },
+    {
+     "p": "Many farms on one paid AI key and CPU",
+     "s": "Multi-tenant: register, owner approval, HMAC-signed tenant key; daily caps per farm, per network and overall; fails closed on deploy"
+    },
+    {
+     "p": "Free hosting that sleeps when idle",
+     "s": "One-click sign-in link keeps retrying while the server wakes, and approved farms survive restarts with no database"
+    }
+   ],
+   "imgSrc": "project-poultry.png"
+  },
+  {
+   "num": "02",
+   "accent": "amber",
+   "liveUrl": "demo",
+   "title": "Bench Resource Optimizer",
+   "subtitle": "Enterprise HR",
+   "story": [
+    {
+     "k": "Problem",
+     "v": "Skilled engineers sit idle between projects (on the \"bench\"), while projects struggle to find people with the right skills."
+    },
+    {
+     "k": "Constraint",
+     "v": "Skills are vague, CVs cannot be trusted, and every AI call adds delay, cost and a chance of failure."
+    },
+    {
+     "k": "Decision",
+     "v": "Hybrid RAG (FAISS + BM25, HyDE, CRAG) with multi-agent planning, Redis caching, Kafka, SSE streaming and G1–G5 guardrails."
+    },
+    {
+     "k": "Result",
+     "v": "222 tests · semantic caching · circuit breakers · injection detection · live streaming · memory that survives restarts."
+    }
+   ],
+   "desc": "Matches idle engineers to open roles and plans their upskilling.",
+   "github": "https://github.com/RavSinghChandan",
+   "tags": [
+    {
+     "label": "Python",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "FAISS + BM25",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "HyDE + CRAG",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "Kafka",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Redis",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Angular 17",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "SQLite WAL",
+     "cls": "tag-green"
+    },
+    {
+     "label": "SSE Streaming",
+     "cls": "tag-green"
+    },
+    {
+     "label": "222 Tests",
+     "cls": "tag-amber"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "Accurate skill-to-role matching at scale",
+     "s": "FAISS + BM25 + RRF + HyDE + CRAG + cross-encoder reranker — full hybrid stack"
+    },
+    {
+     "p": "Repeated LLM calls drive up cost and delay",
+     "s": "Semantic cache L1 (exact <1ms) + L2 (cosine ≥ 0.92) backed by Redis"
+    },
+    {
+     "p": "CV text cannot be trusted and may hide attacks",
+     "s": "G2 injection detection scans every CV before any LLM call reaches the model"
+    },
+    {
+     "p": "One failing agent makes users wait until they time out",
+     "s": "Circuit breaker: 5 failures → opens → graceful fallback in milliseconds"
+    },
+    {
+     "p": "Agent memory is lost on every server restart",
+     "s": "Write-through episodic memory to SQLite WAL — survives restarts"
+    },
+    {
+     "p": "Slow plan writing freezes the screen",
+     "s": "SSE streaming — Angular EventSource renders tokens live, TTFT under 1.5s"
+    },
+    {
+     "p": "Role data is stuck in hard-coded JSON",
+     "s": "Admin CRUD API + async FAISS/BM25 rebuild — live updates, zero downtime"
+    },
+    {
+     "p": "Testing the whole enterprise stack",
+     "s": "222 tests that finish in seconds, not minutes, with no outside services needed in CI"
+    }
+   ],
+   "permissions": {
+    "source": "backend/fde/config.py → PERMISSION_MATRIX, checked by fde/permissions.py",
+    "note": "Default deny: anything not granted is refused, and every check is counted and logged. An agent can recommend a person for a role, but only HR decides staffing.",
+    "rows": [
+     {
+      "who": "CV parser agent",
+      "human": false,
+      "read": [
+       "CV text"
+      ],
+      "create": [
+       "profile"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "Role mapping agent",
+      "human": false,
+      "read": [
+       "profile",
+       "role catalog",
+       "search index",
+       "memory"
+      ],
+      "create": [
+       "role match"
+      ],
+      "update": [
+       "memory"
+      ],
+      "approve": [],
+      "gate": "staffing decision needs HR"
+     },
+     {
+      "who": "Planning agent",
+      "human": false,
+      "read": [
+       "profile",
+       "role match"
+      ],
+      "create": [
+       "learning plan"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "Tracking agent",
+      "human": false,
+      "detail": "rule-based",
+      "read": [
+       "learning plan",
+       "progress"
+      ],
+      "create": [],
+      "update": [
+       "progress",
+       "readiness score",
+       "memory"
+      ],
+      "approve": []
+     },
+     {
+      "who": "LLM judge",
+      "human": false,
+      "detail": "scores quality, changes nothing else",
+      "read": [
+       "role match",
+       "learning plan",
+       "evaluation input"
+      ],
+      "create": [
+       "quality scores"
+      ],
+      "update": [],
+      "approve": []
+     },
+     {
+      "who": "HR admin",
+      "human": true,
+      "read": [
+       "everything"
+      ],
+      "create": [
+       "roles",
+       "staffing decision"
+      ],
+      "update": [
+       "role catalog",
+       "search index"
+      ],
+      "approve": [
+       "staffing decision"
+      ]
+     }
+    ]
+   },
+   "imgSrc": "project-bench.png"
+  },
+  {
+   "num": "03",
+   "accent": "cyan",
+   "liveUrl": "demo",
+   "title": "Agentic Growth OS",
+   "subtitle": "Marketing agents",
+   "desc": "Drag-and-drop AI agents that run marketing campaigns.",
+   "github": "https://github.com/RavSinghChandan",
+   "tags": [
+    {
+     "label": "Python",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "LangGraph",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Multi-Agent",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Learning Engine",
+     "cls": "tag-green"
+    },
+    {
+     "label": "Angular 17",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "SVG Canvas",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "Feedback Loops",
+     "cls": "tag-amber"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "Marketing agents must work together without overwriting shared data",
+     "s": "LangGraph StateGraph — 5 agents as nodes, conditional edges, immutable state mutations"
+    },
+    {
+     "p": "The system must get better with every run",
+     "s": "Learning engine: similarity match past campaigns, apply rule-based improvements, log ROI delta"
+    },
+    {
+     "p": "Non-technical users need to design agent pipelines by drawing them",
+     "s": "SVG drag-and-drop canvas with animated edges showing live agent data flow"
+    },
+    {
+     "p": "Campaign memory must be saved and searchable across runs",
+     "s": "JSON campaign store with similarity matching — retrieves closest past run on new execution"
+    }
+   ],
+   "imgSrc": "project-agentic.png"
+  },
+  {
+   "num": "04",
+   "accent": "amber",
+   "liveUrl": "demo",
+   "title": "AI Content Factory",
+   "subtitle": "YouTube automation",
+   "desc": "Topic in, finished YouTube video out. 11 agents.",
+   "github": "https://github.com/RavSinghChandan/ai-engineer",
+   "tags": [
+    {
+     "label": "Python",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "LangGraph",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "DeepSeek LLM",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "Kokoro TTS (free)",
+     "cls": "tag-green"
+    },
+    {
+     "label": "FFmpeg",
+     "cls": "tag-green"
+    },
+    {
+     "label": "Angular 20",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "WebSocket Live",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Creator Profiles",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "Zero-Cost Stack",
+     "cls": "tag-red"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "11 production stages must run as one reliable pipeline",
+     "s": "LangGraph StateGraph — conditional entry (own-script bypasses research/review), review loop with revision budget, per-agent runs persisted with live WebSocket events"
+    },
+    {
+     "p": "Voice APIs charge per character, so daily videos get expensive",
+     "s": "Kokoro ONNX neural TTS runs fully on-device: model downloads once (~330MB), unlimited natural narration at ₹0 forever"
+    },
+    {
+     "p": "Plain slide videos bore viewers",
+     "s": "LLM designs a content-specific diagram for every slide (flow / steps / pillars / comparison) from that slide's own words — rendered locally with Pillow, synced to narration"
+    },
+    {
+     "p": "The creator is hard-coded into the pipeline",
+     "s": "Creator Profiles: per-person voice + avatar + photo, selectable per project. In-app training studio records audio/video in the browser — no external dashboards"
+    },
+    {
+     "p": "Long renders with zero visibility — did it crash or is it working?",
+     "s": "Every agent event persisted to SQLite AND broadcast over WebSocket — page refresh replays history then continues live, gap-free"
+    },
+    {
+     "p": "Thumbnails looked amateur next to real YouTube videos",
+     "s": "LLM designs headline / kicker / colors honoring creator instructions; Pillow composites the creator's photo with a soft fade — real CTR-grade thumbnails"
+    }
+   ],
+   "imgSrc": "project-content-factory.png"
+  },
+  {
+   "num": "05",
+   "accent": "green",
+   "liveUrl": "https://portfolio-quyi2c8kj-ravsinghchandans-projects.vercel.app",
+   "title": "RunbookAI",
+   "subtitle": "IT incident response",
+   "story": [
+    {
+     "k": "Problem",
+     "v": "During an outage, engineers need the right commands, in the right order, under pressure."
+    },
+    {
+     "k": "Constraint",
+     "v": "A made-up kubectl command in the middle of an outage is worse than no answer at all."
+    },
+    {
+     "k": "Decision",
+     "v": "No RAG: commands are pulled out once, when a document is added, and returned word for word from SQLite. A NetworkX DAG keeps the steps in a safe order. Internal and official docs are ranked and checked for conflicts."
+    },
+    {
+     "k": "Result",
+     "v": "Zero made-up commands · safe step order · automatic conflict detection · 137 tests."
+    }
+   ],
+   "desc": "Incident answers with zero made-up commands.",
+   "github": "https://github.com/RavSinghChandan/ai-engineer",
+   "tags": [
+    {
+     "label": "Python",
+     "cls": "tag-green"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-green"
+    },
+    {
+     "label": "LangGraph",
+     "cls": "tag-green"
+    },
+    {
+     "label": "NetworkX DAG",
+     "cls": "tag-green"
+    },
+    {
+     "label": "SQLite WAL",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Angular 21",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "K8s Docs Scraper",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "Conflict Detection",
+     "cls": "tag-amber"
+    },
+    {
+     "label": "RAGless",
+     "cls": "tag-red"
+    },
+    {
+     "label": "137 Tests",
+     "cls": "tag-amber"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "An LLM making up kubectl commands during an outage",
+     "s": "RAGless architecture: LLM extracts commands once at ingest, SQL returns them verbatim at query time — commands_source: \"database\" on every response"
+    },
+    {
+     "p": "Step order is lost when documents are split up for RAG",
+     "s": "NetworkX DiGraph built from depends_on links — topological sort guarantees safe execution order every time"
+    },
+    {
+     "p": "Engineers do not know whether to follow the company runbook or the official K8s docs",
+     "s": "Three-panel response: Internal (Priority 1) → Combined agreed steps (Priority 2) → Official fallback (Priority 3) — ranked, color-coded and flagged for conflicts"
+    },
+    {
+     "p": "Number conflicts between internal and official docs go unnoticed",
+     "s": "Conflict detector scans VALUE_CONFLICT, ORDER_CONFLICT, MISSING_STEP, EXTRA_STEP via regex — populates runbook_conflicts table, surfaced in UI with severity + recommendation"
+    },
+    {
+     "p": "Official Kubernetes docs are outside the system",
+     "s": "K8s docs scraper pulls 10 pages from kubernetes/website GitHub raw markdown, LLM extracts steps, stored as source_type=official — 22 total runbooks"
+    },
+    {
+     "p": "Engineers run every step one by one, even when some could run together",
+     "s": "NetworkX parallel_groups finds the steps that can run at the same time (for example, Steps 4 and 5) and shows them in the Execution Graph tab"
+    }
+   ],
+   "imgSrc": "project-runbookai.png"
+  },
+  {
+   "num": "06",
+   "accent": "blue",
+   "liveUrl": "demo",
+   "title": "Universal Agent",
+   "subtitle": "Any app, one config",
+   "story": [
+    {
+     "k": "Problem",
+     "v": "Every app needed its own chatbot, so the same agent code was copied across four products."
+    },
+    {
+     "k": "Constraint",
+     "v": "Different stacks (FastAPI, Angular, React, plain HTML), different domains, and no lock-in to one LLM provider."
+    },
+    {
+     "k": "Decision",
+     "v": "One agent core; domain, persona and tools set in YAML; an LLM abstraction layer; SDKs for each frontend."
+    },
+    {
+     "k": "Result",
+     "v": "Build once, configure per domain: one engine serves four apps, and switching LLM providers takes one line of config."
+    }
+   ],
+   "desc": "One AI agent that plugs into any app.",
+   "github": "https://github.com/RavSinghChandan/ai-engineer",
+   "tags": [
+    {
+     "label": "Python",
+     "cls": "tag-blue"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-blue"
+    },
+    {
+     "label": "LangGraph ReAct",
+     "cls": "tag-blue"
+    },
+    {
+     "label": "DeepSeek",
+     "cls": "tag-blue"
+    },
+    {
+     "label": "Claude / GPT-4",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "Angular SDK",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "React SDK",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "JS Widget",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "YAML Config",
+     "cls": "tag-green"
+    },
+    {
+     "label": "20 Tests",
+     "cls": "tag-amber"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "Every project needs its own chatbot, so agent code is copied across 4 apps",
+     "s": "Single universal agent core — swap domain persona via YAML only. AstroIntel, Bench, RunbookAI, Agentic Growth OS all share the same engine"
+    },
+    {
+     "p": "Locked to one LLM provider: switching from GPT-4 to DeepSeek means rewriting code",
+     "s": "LLM abstraction layer: change one line in config.yaml to switch providers. No code changes. Tested with DeepSeek, Claude, GPT-4, Ollama"
+    },
+    {
+     "p": "Frontend teams need a chat UI but cannot set up a backend",
+     "s": "JS SDK: one <script> tag in any HTML page. Angular service adapter. React hook + widget. All pointing at the same FastAPI backend"
+    },
+    {
+     "p": "The agent needs domain knowledge without a full RAG pipeline",
+     "s": "YAML extra_facts inject structured knowledge directly into system prompt. Optional FAISS knowledge base for heavy document use cases"
+    },
+    {
+     "p": "Chat history is lost on every page reload",
+     "s": "Per-session in-process memory store with TTL. Sessions auto-expire, history carried across messages within session"
+    },
+    {
+     "p": "Multi-app deployment — each app needs its own persona and tools",
+     "s": "5 pre-built configs: astrointel, bench, runbookai, agentic, universal. Each sets name, persona, tools, CORS origins independently"
+    }
+   ],
+   "imgSrc": "project-universal-agent.png"
+  },
+  {
+   "num": "07",
+   "accent": "blue",
+   "liveUrl": "https://ai-blueprint-rust.vercel.app",
+   "title": "AI System Design Blueprint",
+   "subtitle": "P1–P15 patterns",
+   "desc": "15 production AI patterns as interactive diagrams.",
+   "github": "https://github.com/RavSinghChandan/ai-engineer",
+   "tags": [
+    {
+     "label": "Angular 17",
+     "cls": "tag-indigo"
+    },
+    {
+     "label": "TypeScript",
+     "cls": "tag-indigo"
+    },
+    {
+     "label": "15 Patterns",
+     "cls": "tag-purple"
+    },
+    {
+     "label": "FastAPI",
+     "cls": "tag-indigo"
+    },
+    {
+     "label": "LangGraph",
+     "cls": "tag-indigo"
+    },
+    {
+     "label": "RAG",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "Multi-Agent",
+     "cls": "tag-cyan"
+    },
+    {
+     "label": "GDPR",
+     "cls": "tag-green"
+    },
+    {
+     "label": "Vercel",
+     "cls": "tag-amber"
+    }
+   ],
+   "challenges": [
+    {
+     "p": "15 complex flow diagrams that must all look the same",
+     "s": "Single PatternFlowComponent driven by a data service — one template renders all 15 patterns identically"
+    },
+    {
+     "p": "Code must be easy to read when shared on YouTube",
+     "s": "White background, dark text, light syntax highlight — no solid fills, diamond nodes use saturated tint backgrounds"
+    },
+    {
+     "p": "Drag-to-resize must work the same way on all 15 patterns",
+     "s": "Shared HostListener mousemove/mouseup on the component — pixel-perfect symmetry guaranteed by a single implementation"
+    },
+    {
+     "p": "An AI assistant must explain any pattern in context",
+     "s": "Aarav FAB on every page — LangGraph ReAct agent at localhost:8000, per-session memory, answers questions scoped to P1–P15"
+    }
+   ],
+   "imgSrc": ""
+  }
+ ],
+ "FACTS": {
+  "tests": {
+   "aura": 415,
+   "bench": 222,
+   "seconds": 4,
+   "total": 637,
+   "secondsWord": "four"
+  },
+  "agents": {
+   "inGraph": 16,
+   "production": 18
+  },
+  "languages": {
+   "aura": 23,
+   "aaina": 11,
+   "poultry": 13
+  },
+  "latency": {
+   "beforeSeconds": 78,
+   "afterSeconds": 4,
+   "cutPercent": 95
+  },
+  "costPerAnalysis": "0.000137",
+  "guardrailLayers": 5,
+  "apps": 4
+ }
+}

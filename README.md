@@ -1,23 +1,29 @@
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/banner.svg" width="100%" alt="Chandan Kumar, Agentic AI Engineer, Cyber Team, Deloitte USI, Bengaluru" /></a>
-
 <div align="center">
 
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/typing.svg" width="900" alt="Agentic AI Engineer. I take AI from problem to production. Cyber Team, Deloitte USI, Bengaluru. M.S. in AI and Cyber Security, IIT Patna, Pursuing, from Jan 2027." /></a>
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/hero.svg" width="880" alt="Chandan Kumar, Agentic AI Engineer, Deloitte USI cyber team. I take AI from problem to production." /></a>
 
 </div>
 
-<br/>
+<p align="center">
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="https://img.shields.io/badge/View_Engineering_Work_→-6EC63A?style=for-the-badge&logoColor=black" alt="View Engineering Work →" /></a>
+&nbsp;
+<a href="https://chandan-kumar-ai-engineer.vercel.app/Chandan_Kumar_Forward_Deployed_Engineer_Resume.pdf"><img src="https://img.shields.io/badge/Download_Resume-111111?style=for-the-badge&logoColor=6EC63A" alt="Download Resume" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/rav-chandan-kumar-singh-767374315/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logoColor=6EC63A" alt="LinkedIn" /></a>
+</p>
 
 <div align="center">
 
 <p align="center">
 <a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/social/portfolio.png" height="68" alt="Portfolio" title="Portfolio" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/chandankumar-ai/"><img src="./assets/social/linkedin.svg" height="68" alt="LinkedIn" title="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/rav-chandan-kumar-singh-767374315/"><img src="./assets/social/linkedin.svg" height="68" alt="LinkedIn" title="LinkedIn" /></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.youtube.com/@aiwithrav"><img src="./assets/social/youtube.svg" height="68" alt="YouTube" title="YouTube" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/aiwithrav"><img src="./assets/social/instagram.svg" height="68" alt="Instagram" title="Instagram" /></a>
+<a href="https://www.instagram.com/ai_with_rav/"><img src="./assets/social/instagram.svg" height="68" alt="Instagram" title="Instagram" /></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://x.com/aiwithrav"><img src="./assets/social/x.svg" height="68" alt="X" title="X" /></a>
 &nbsp;&nbsp;&nbsp;
@@ -32,12 +38,424 @@
 
 </div>
 
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="./assets/banners/01-products.svg" width="880" alt="Step 1 of 7: My Products" /></a>
+
+</div>
+
+<div align="center">
+
+<img src="./assets/heads/projects.svg" width="880" alt="Projects: Systems I have built" />
+
+</div>
+
+<div align="center">
+
+<a href="https://aurawithrav.com"><img src="./assets/projects/01-aura-with-rav.svg" width="880" alt="Aura with Rav: 16 AI agents write a personal reading in 23 Indian languages." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://aurawithrav.com"><img src="https://img.shields.io/badge/Visit_Live_Product-aurawithrav.com-6EC63A?style=for-the-badge&logoColor=black" alt="Visit Live Product-aurawithrav.com" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>6 problems solved</code></summary>
+
+**Problem** &nbsp; People want numerology and astrology readings in plain language, without jargon, and they want to ask their own questions.
+
+**Constraint** &nbsp; It is a public product: real sign-ups, untrusted input, AI cost and speed, and readings that must not make up facts.
+
+**Decision** &nbsp; Angular on Vercel, and a Docker FastAPI + LangGraph backend on Render. Every reading passes security checks, expert agents, a fact check, a grammar check and a human approval before release.
+
+**Result** &nbsp; Live at aurawithrav.com on its own domain, with HTTPS, sign-up and health monitoring. I own it end to end, from the first idea to keeping it running.
+
+| Problem | How it was solved |
+|---|---|
+| 16 agents working together without conflicts | LangGraph runs the agents as a graph: each agent is a node, and the edges decide what runs next |
+| Multi-tenant SaaS — 3 roles (USER / ADMIN / SUPERADMIN) | JWT Bearer + X-API-Key dual auth, role-based route guards, 76 auth tests |
+| Finding the right facts for spiritual questions | Hybrid RAG with multi-query expansion, so unclear questions still find the right facts |
+| The AI making things up in sensitive predictions | G1–G5 guardrails: rate limit, injection detection, PII filter, faithfulness gate |
+| Reports in 23 Indian languages | Language-aware prompt templating + dynamic PDF rendering per locale |
+| Reliable tests that do not call the real LLM | 415 tests that finish in seconds, not minutes. They cover the full stack with a mock LLM and never fail at random |
+
+</details>
+
+<details>
+<summary><b>＋ Agent permissions</b> &nbsp;·&nbsp; <code>default deny</code></summary>
+
+Default deny: anything not granted is refused, and every check is counted and logged. No agent can read a customer's email, phone or sign-in data.
+
+<sub>Source: <code>fde/config.py → PERMISSION_MATRIX, checked by fde/permissions.py</code></sub>
+
+| Who | Reads | Creates | Updates | Approves |
+|---|---|---|---|---|
+| **Question agent** | user question | normalized questions | — | — |
+| **5 domain agents**<br/><sub>astrology, numerology, palmistry, tarot, vastu</sub> | birth profile, normalized questions, module inputs | domain readings | — | — |
+| **Meta agent**<br/><sub>never sees raw birth details</sub> | domain readings | consolidated insights | — | — |
+| **Remedy agent** | consolidated insights | remedies | — | — |
+| **Admin review agent** | consolidated insights, remedies, past corrections | review draft | — | — |
+| **Holistic agent**<br/><sub>the 14-chapter 360° report</sub> | birth profile | review draft | — | — |
+| **Report agent**<br/><sub>🔒 final report needs a human first</sub> | review draft, remedies | final report | — | — |
+| **Grammar agent**<br/><sub>wording only, may not change facts</sub> | final report | — | final report | — |
+| **Translation agent** | final report | translated report | — | — |
+| 🧑 **Human reviewer** | everything | past corrections | review draft, final report | final report |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/projects/01-aura-with-rav-demo.webp" width="880" alt="Walkthrough of Aura with Rav, one step at a time" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://aaina-ai.vercel.app"><img src="./assets/projects/08-aaina.svg" width="880" alt="Aaina: AI mirror for salons: one selfie, three haircuts, a care plan." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://aaina-ai.vercel.app"><img src="https://img.shields.io/badge/Visit_Live_Product-aaina--ai.vercel.app-6EC63A?style=for-the-badge&logoColor=black" alt="Visit Live Product-aaina--ai.vercel.app" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>8 problems solved</code></summary>
+
+**Problem** &nbsp; Salons pick haircuts by guesswork, and customers cannot picture a cut on their own face before it is done.
+
+**Constraint** &nbsp; A public app on free hosting: unknown visitors using a paid AI key, photo privacy, no GPU, and a server that sleeps when idle.
+
+**Decision** &nbsp; Angular on Vercel, and a Docker FastAPI backend on Render. Seven agents run as a YAML-defined DAG with schema checks and rule-based fallbacks. Face shape is measured on the phone. Salons register, I approve them, and they sign in with a signed tenant key.
+
+**Result** &nbsp; Live at aaina-ai.vercel.app in 11 languages. Tests against the live model found that it ignored a customer's dislikes in 3 of 15 consultations. The code now enforces that rule, and every check passes at 100% on each build.
+
+| Problem | How it was solved |
+|---|---|
+| New features without touching core code | Agents, workflows and the intake form are YAML manifests; the engine runs any DAG in parallel |
+| An LLM recommending cuts that do not exist | Answers are grounded in a style catalog with an audience filter, schema-checked, and fall back to rules |
+| The model ignoring "never give me a fade" | Live evals caught it in 20% of answers; the catalog is now narrowed to what the customer allows before the model sees it, checked after, with one repair retry: 100% |
+| Knowing how the agents behave in production | Ops panel: per agent step, how often the AI answer was kept, repaired or replaced, with p50 / p95 latency |
+| The text model cannot see the photo | Face shape, hair color, length and beard are measured on the phone with MediaPipe and sent as data |
+| Many salons on one paid AI key | Multi-tenant: register, owner approval, HMAC-signed tenant key + username; each salon isolated; daily caps; fails closed |
+| Photo privacy for real customers | Explicit consent, measurement on the device, and the photo is never stored on the server |
+| Free hosting that sleeps when idle | The app wakes the API as soon as someone lands, so it is ready by the last step |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/projects/08-aaina-demo.webp" width="880" alt="Walkthrough of Aaina, one step at a time" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://poultry-360.vercel.app"><img src="./assets/projects/09-poultry-360.svg" width="880" alt="Poultry 360: AI farm assistant: flock count, feed plans, health checks." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://poultry-360.vercel.app"><img src="https://img.shields.io/badge/Visit_Live_Product-poultry--360.vercel.app-6EC63A?style=for-the-badge&logoColor=black" alt="Visit Live Product-poultry--360.vercel.app" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan/poultry-360"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>7 problems solved</code></summary>
+
+**Problem** &nbsp; Small poultry farmers in India count birds by hand, guess the feed, and get advice that is not in their language and has no source.
+
+**Constraint** &nbsp; Farmers use cheap phones in a shed and read Bengali or Hindi. The app is public, on free hosting, with a CPU-only vision model and a paid AI key.
+
+**Decision** &nbsp; One Docker image on Render: FastAPI serves the API and the Angular app. A YOLO11 ONNX model counts birds from a photo or video on the CPU. Every feed number comes from a published table, and the AI only explains it. Farms register, I approve them, and they sign in with a signed tenant key.
+
+**Result** &nbsp; Live at poultry-360.vercel.app in 13 Indian languages, with read-aloud. Tests on 40 farmer questions found that problem reports in Hinglish went to the wrong place (only 5 of 13 were right). I fixed that to 100%, and raised the guard against made-up feed numbers from 78% to 100%.
+
+| Problem | How it was solved |
+|---|---|
+| An AI telling a farmer a wrong feed number | Numbers come only from NRC and BIS tables with the source shown; the LLM explains them and never originates one |
+| Counting birds without a GPU | YOLO11n exported to ONNX runs on the CPU in one 630 MB image; video samples frames and reports the best one |
+| A count from the model that people trust blindly | Every bird is boxed as clear or uncertain, a likely range is shown, and the farmer confirms the number that is recorded |
+| Farmers who do not read English | 13 Indian languages with read-aloud and picture-first screens; English first, each language falls back cleanly |
+| Farmers texting in Hinglish | A router eval on English, Hindi and Hinglish questions runs in CI; it caught sick-flock reports sent to the chart path and fixed them |
+| Many farms on one paid AI key and CPU | Multi-tenant: register, owner approval, HMAC-signed tenant key; daily caps per farm, per network and overall; fails closed on deploy |
+| Free hosting that sleeps when idle | One-click sign-in link keeps retrying while the server wakes, and approved farms survive restarts with no database |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/projects/09-poultry-360-demo.webp" width="880" alt="Walkthrough of Poultry 360, one step at a time" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="./assets/projects/02-bench-resource-optimizer.svg" width="880" alt="Bench Resource Optimizer: Matches idle engineers to open roles and plans their upskilling." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="https://img.shields.io/badge/Live_Demo-on_my_portfolio-6EC63A?style=for-the-badge&logoColor=black" alt="Live Demo-on my portfolio" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>8 problems solved</code></summary>
+
+**Problem** &nbsp; Skilled engineers sit idle between projects (on the "bench"), while projects struggle to find people with the right skills.
+
+**Constraint** &nbsp; Skills are vague, CVs cannot be trusted, and every AI call adds delay, cost and a chance of failure.
+
+**Decision** &nbsp; Hybrid RAG (FAISS + BM25, HyDE, CRAG) with multi-agent planning, Redis caching, Kafka, SSE streaming and G1–G5 guardrails.
+
+**Result** &nbsp; 222 tests · semantic caching · circuit breakers · injection detection · live streaming · memory that survives restarts.
+
+| Problem | How it was solved |
+|---|---|
+| Accurate skill-to-role matching at scale | FAISS + BM25 + RRF + HyDE + CRAG + cross-encoder reranker — full hybrid stack |
+| Repeated LLM calls drive up cost and delay | Semantic cache L1 (exact <1ms) + L2 (cosine ≥ 0.92) backed by Redis |
+| CV text cannot be trusted and may hide attacks | G2 injection detection scans every CV before any LLM call reaches the model |
+| One failing agent makes users wait until they time out | Circuit breaker: 5 failures → opens → graceful fallback in milliseconds |
+| Agent memory is lost on every server restart | Write-through episodic memory to SQLite WAL — survives restarts |
+| Slow plan writing freezes the screen | SSE streaming — Angular EventSource renders tokens live, TTFT under 1.5s |
+| Role data is stuck in hard-coded JSON | Admin CRUD API + async FAISS/BM25 rebuild — live updates, zero downtime |
+| Testing the whole enterprise stack | 222 tests that finish in seconds, not minutes, with no outside services needed in CI |
+
+</details>
+
+<details>
+<summary><b>＋ Agent permissions</b> &nbsp;·&nbsp; <code>default deny</code></summary>
+
+Default deny: anything not granted is refused, and every check is counted and logged. An agent can recommend a person for a role, but only HR decides staffing.
+
+<sub>Source: <code>backend/fde/config.py → PERMISSION_MATRIX, checked by fde/permissions.py</code></sub>
+
+| Who | Reads | Creates | Updates | Approves |
+|---|---|---|---|---|
+| **CV parser agent** | CV text | profile | — | — |
+| **Role mapping agent**<br/><sub>🔒 staffing decision needs HR</sub> | profile, role catalog, search index, memory | role match | memory | — |
+| **Planning agent** | profile, role match | learning plan | — | — |
+| **Tracking agent**<br/><sub>rule-based</sub> | learning plan, progress | — | progress, readiness score, memory | — |
+| **LLM judge**<br/><sub>scores quality, changes nothing else</sub> | role match, learning plan, evaluation input | quality scores | — | — |
+| 🧑 **HR admin** | everything | roles, staffing decision | role catalog, search index | staffing decision |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/projects/02-bench-resource-optimizer-demo.webp" width="880" alt="Walkthrough of Bench Resource Optimizer, one step at a time" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="./assets/projects/03-agentic-growth-os.svg" width="880" alt="Agentic Growth OS: Drag-and-drop AI agents that run marketing campaigns." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="https://img.shields.io/badge/Live_Demo-on_my_portfolio-6EC63A?style=for-the-badge&logoColor=black" alt="Live Demo-on my portfolio" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>4 problems solved</code></summary>
+
+| Problem | How it was solved |
+|---|---|
+| Marketing agents must work together without overwriting shared data | LangGraph StateGraph — 5 agents as nodes, conditional edges, immutable state mutations |
+| The system must get better with every run | Learning engine: similarity match past campaigns, apply rule-based improvements, log ROI delta |
+| Non-technical users need to design agent pipelines by drawing them | SVG drag-and-drop canvas with animated edges showing live agent data flow |
+| Campaign memory must be saved and searchable across runs | JSON campaign store with similarity matching — retrieves closest past run on new execution |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/projects/03-agentic-growth-os-demo.webp" width="880" alt="Walkthrough of Agentic Growth OS, one step at a time" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="./assets/projects/04-ai-content-factory.svg" width="880" alt="AI Content Factory: Topic in, finished YouTube video out. 11 agents." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="https://img.shields.io/badge/Live_Demo-on_my_portfolio-6EC63A?style=for-the-badge&logoColor=black" alt="Live Demo-on my portfolio" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan/ai-engineer"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>6 problems solved</code></summary>
+
+| Problem | How it was solved |
+|---|---|
+| 11 production stages must run as one reliable pipeline | LangGraph StateGraph — conditional entry (own-script bypasses research/review), review loop with revision budget, per-agent runs persisted with live WebSocket events |
+| Voice APIs charge per character, so daily videos get expensive | Kokoro ONNX neural TTS runs fully on-device: model downloads once (~330MB), unlimited natural narration at ₹0 forever |
+| Plain slide videos bore viewers | LLM designs a content-specific diagram for every slide (flow / steps / pillars / comparison) from that slide's own words — rendered locally with Pillow, synced to narration |
+| The creator is hard-coded into the pipeline | Creator Profiles: per-person voice + avatar + photo, selectable per project. In-app training studio records audio/video in the browser — no external dashboards |
+| Long renders with zero visibility — did it crash or is it working? | Every agent event persisted to SQLite AND broadcast over WebSocket — page refresh replays history then continues live, gap-free |
+| Thumbnails looked amateur next to real YouTube videos | LLM designs headline / kicker / colors honoring creator instructions; Pillow composites the creator's photo with a soft fade — real CTR-grade thumbnails |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/projects/04-ai-content-factory-demo.webp" width="880" alt="Walkthrough of AI Content Factory, one step at a time" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://portfolio-quyi2c8kj-ravsinghchandans-projects.vercel.app"><img src="./assets/projects/05-runbookai.svg" width="880" alt="RunbookAI: Incident answers with zero made-up commands." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://portfolio-quyi2c8kj-ravsinghchandans-projects.vercel.app"><img src="https://img.shields.io/badge/Visit_Live_Product-portfolio--quyi2c8kj--ravsinghchandans--projects.vercel.app-6EC63A?style=for-the-badge&logoColor=black" alt="Visit Live Product-portfolio--quyi2c8kj--ravsinghchandans--projects.vercel.app" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan/ai-engineer"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>6 problems solved</code></summary>
+
+**Problem** &nbsp; During an outage, engineers need the right commands, in the right order, under pressure.
+
+**Constraint** &nbsp; A made-up kubectl command in the middle of an outage is worse than no answer at all.
+
+**Decision** &nbsp; No RAG: commands are pulled out once, when a document is added, and returned word for word from SQLite. A NetworkX DAG keeps the steps in a safe order. Internal and official docs are ranked and checked for conflicts.
+
+**Result** &nbsp; Zero made-up commands · safe step order · automatic conflict detection · 137 tests.
+
+| Problem | How it was solved |
+|---|---|
+| An LLM making up kubectl commands during an outage | RAGless architecture: LLM extracts commands once at ingest, SQL returns them verbatim at query time — commands_source: "database" on every response |
+| Step order is lost when documents are split up for RAG | NetworkX DiGraph built from depends_on links — topological sort guarantees safe execution order every time |
+| Engineers do not know whether to follow the company runbook or the official K8s docs | Three-panel response: Internal (Priority 1) → Combined agreed steps (Priority 2) → Official fallback (Priority 3) — ranked, color-coded and flagged for conflicts |
+| Number conflicts between internal and official docs go unnoticed | Conflict detector scans VALUE_CONFLICT, ORDER_CONFLICT, MISSING_STEP, EXTRA_STEP via regex — populates runbook_conflicts table, surfaced in UI with severity + recommendation |
+| Official Kubernetes docs are outside the system | K8s docs scraper pulls 10 pages from kubernetes/website GitHub raw markdown, LLM extracts steps, stored as source_type=official — 22 total runbooks |
+| Engineers run every step one by one, even when some could run together | NetworkX parallel_groups finds the steps that can run at the same time (for example, Steps 4 and 5) and shows them in the Execution Graph tab |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/projects/05-runbookai-demo.webp" width="880" alt="Walkthrough of RunbookAI, one step at a time" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="./assets/projects/06-universal-agent.svg" width="880" alt="Universal Agent: One AI agent that plugs into any app." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="https://img.shields.io/badge/Live_Demo-on_my_portfolio-6EC63A?style=for-the-badge&logoColor=black" alt="Live Demo-on my portfolio" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan/ai-engineer"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>6 problems solved</code></summary>
+
+**Problem** &nbsp; Every app needed its own chatbot, so the same agent code was copied across four products.
+
+**Constraint** &nbsp; Different stacks (FastAPI, Angular, React, plain HTML), different domains, and no lock-in to one LLM provider.
+
+**Decision** &nbsp; One agent core; domain, persona and tools set in YAML; an LLM abstraction layer; SDKs for each frontend.
+
+**Result** &nbsp; Build once, configure per domain: one engine serves four apps, and switching LLM providers takes one line of config.
+
+| Problem | How it was solved |
+|---|---|
+| Every project needs its own chatbot, so agent code is copied across 4 apps | Single universal agent core — swap domain persona via YAML only. AstroIntel, Bench, RunbookAI, Agentic Growth OS all share the same engine |
+| Locked to one LLM provider: switching from GPT-4 to DeepSeek means rewriting code | LLM abstraction layer: change one line in config.yaml to switch providers. No code changes. Tested with DeepSeek, Claude, GPT-4, Ollama |
+| Frontend teams need a chat UI but cannot set up a backend | JS SDK: one <script> tag in any HTML page. Angular service adapter. React hook + widget. All pointing at the same FastAPI backend |
+| The agent needs domain knowledge without a full RAG pipeline | YAML extra_facts inject structured knowledge directly into system prompt. Optional FAISS knowledge base for heavy document use cases |
+| Chat history is lost on every page reload | Per-session in-process memory store with TTL. Sessions auto-expire, history carried across messages within session |
+| Multi-app deployment — each app needs its own persona and tools | 5 pre-built configs: astrointel, bench, runbookai, agentic, universal. Each sets name, persona, tools, CORS origins independently |
+
+</details>
+
+<div align="center">
+
+<img src="./assets/projects/06-universal-agent-demo.webp" width="880" alt="Walkthrough of Universal Agent, one step at a time" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://ai-blueprint-rust.vercel.app"><img src="./assets/projects/07-ai-system-design-blueprint.svg" width="880" alt="AI System Design Blueprint: 15 production AI patterns as interactive diagrams." /></a>
+
+</div>
+
+<p align="center">
+<a href="https://ai-blueprint-rust.vercel.app"><img src="https://img.shields.io/badge/Visit_Live_Product-ai--blueprint--rust.vercel.app-6EC63A?style=for-the-badge&logoColor=black" alt="Visit Live Product-ai--blueprint--rust.vercel.app" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan/ai-engineer"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+</p>
+
+<details>
+<summary><b>＋ How it was built</b> &nbsp;·&nbsp; <code>4 problems solved</code></summary>
+
+| Problem | How it was solved |
+|---|---|
+| 15 complex flow diagrams that must all look the same | Single PatternFlowComponent driven by a data service — one template renders all 15 patterns identically |
+| Code must be easy to read when shared on YouTube | White background, dark text, light syntax highlight — no solid fills, diamond nodes use saturated tint backgrounds |
+| Drag-to-resize must work the same way on all 15 patterns | Shared HostListener mousemove/mouseup on the component — pixel-perfect symmetry guaranteed by a single implementation |
+| An AI assistant must explain any pattern in context | Aarav FAB on every page — LangGraph ReAct agent at localhost:8000, per-session memory, answers questions scoped to P1–P15 |
+
+</details>
+
+<br/>
+
 ---
 
 <div align="center">
 
-### 🎙️ I explain one AI concept every day — in the simplest way possible.
-**Follow along on YouTube · Instagram · X &nbsp;→&nbsp; `@aiwithrav`**
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/banners/02-proof.svg" width="880" alt="Step 2 of 7: Proof in Numbers" /></a>
+
+</div>
+
+<div align="center">
+
+<img src="./assets/heads/proof.svg" width="880" alt="Engineering Proof" />
+
+</div>
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/proof.svg" width="880" alt="Engineering proof: live products, 4 apps on 1 engine, 370+ merged PRs, 78s to 4s, per-analysis cost, 0 made-up commands, G1-G5 guardrails, 637 tests, 18+ agents" /></a>
 
 </div>
 
@@ -45,17 +463,75 @@
 
 <div align="center">
 
-## 🌍 Open Source Contributions
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#experience"><img src="./assets/banners/03-experience.svg" width="880" alt="Step 3 of 7: My Work Experience" /></a>
 
-**Merged code into libraries the AI/ML world actually uses.**
+</div>
 
-### How It All Connects
+<div align="center">
 
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/buckyball.webp" width="720" alt="A rotating buckminsterfullerene — 60 vertices, 90 bonds, 12 pentagons and 20 hexagons — carrying my 376 merged open-source pull requests as glowing atoms" /></a>
+<img src="./assets/heads/experience.svg" width="880" alt="Experience" />
 
-<sub>Every merged PR, carried on a C<sub>60</sub> buckyball. Real geometry: 60 vertices, 90 bonds, 12 pentagons, 20 hexagons.<br/><a href="https://chandan-kumar-ai-engineer.vercel.app/#graph">Spin the interactive version on my portfolio →</a></sub>
+</div>
 
-<br/>
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#experience"><img src="./assets/experience.svg" width="880" alt="Experience: Flyboard Ventures, Texala, Nexsys Accelya, Infosys Bank of America, Deloitte USI" /></a>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#skills"><img src="./assets/banners/04-how-i-work.svg" width="880" alt="Step 4 of 7: How I Work" /></a>
+
+</div>
+
+<div align="center">
+
+<img src="./assets/heads/how.svg" width="880" alt="How I Work: Problem to Production" />
+
+</div>
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#skills"><img src="./assets/how-i-work.svg" width="880" alt="Understand, Plan, Build, Launch, Demo, each with a proof number" /></a>
+
+</div>
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#skills"><img src="./assets/stack.svg" width="880" alt="Stack: agentic AI engineering, enterprise integration, production engineering, AI security" /></a>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#opensource"><img src="./assets/banners/05-open-source.svg" width="880" alt="Step 5 of 7: Open Source" /></a>
+
+</div>
+
+<div align="center">
+
+<img src="./assets/heads/opensource.svg" width="880" alt="Open Source" />
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="376 merged pull requests across 33 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 194" /></a>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/neuml/txtai/releases"><img src="./assets/txtai.svg" width="880" alt="Recognised by txtai: featured in the v9.15.0 release, two PRs credited, LinkedIn recommendation from its creator" /></a>
+
+</div>
+
+<div align="center">
 
 <p>
   <a href="https://github.com/joblib/joblib/pull/1812"><img src="./assets/joblib-logo.svg" height="46" alt="joblib" /></a>
@@ -123,78 +599,10 @@
   <a href="https://github.com/agronholm/typeguard/pull/576"><img src="./assets/typeguard-logo.svg" height="46" alt="typeguard" /></a>
 </p>
 
-[![joblib](https://img.shields.io/badge/✓_MERGED-joblib%2Fjoblib_(4.1k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joblib/joblib/pull/1812)
-[![sentence-transformers](https://img.shields.io/badge/✓_MERGED-huggingface%2Fsentence--transformers_(18.9k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/huggingface/sentence-transformers/pull/3855)
-[![nltk](https://img.shields.io/badge/✓_MERGED-nltk%2Fnltk_(14.7k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nltk/nltk/pull/3703)
-[![pypdf](https://img.shields.io/badge/✓_MERGED-py--pdf%2Fpypdf_(10.1k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/py-pdf/pypdf/pull/3929)
-[![authlib](https://img.shields.io/badge/✓_MERGED-authlib%2Fauthlib_(5.4k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/authlib/authlib/pull/919)
-[![fpdf2](https://img.shields.io/badge/✓_MERGED-py--pdf%2Ffpdf2_(1.5k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/py-pdf/fpdf2/pull/1984)
-[![Pillow](https://img.shields.io/badge/✓_MERGED-python--pillow%2FPillow_(13.9k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/python-pillow/Pillow/pull/10146)
-[![pydantic-extra-types](https://img.shields.io/badge/✓_MERGED-pydantic%2Fpydantic--extra--types_(338★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pydantic/pydantic-extra-types/pull/440)
-[![txtai](https://img.shields.io/badge/✓_MERGED-neuml%2Ftxtai_(13k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neuml/txtai/pull/1408)
-[![kornia](https://img.shields.io/badge/✓_MERGED-kornia%2Fkornia_(11.4k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kornia/kornia/pull/5946)
-[![tox](https://img.shields.io/badge/✓_MERGED-tox--dev%2Ftox_(4k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tox-dev/tox/pull/4161)
-[![mistune](https://img.shields.io/badge/✓_MERGED-lepture%2Fmistune_(3.1k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lepture/mistune/pull/501)
-[![docling-core](https://img.shields.io/badge/✓_MERGED-docling--project%2Fdocling--core-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/docling-project/docling-core/pull/872)
-[![doctr](https://img.shields.io/badge/✓_MERGED-mindee%2Fdoctr_(6.4k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mindee/doctr/pull/2187)
-[![trafilatura](https://img.shields.io/badge/✓_MERGED-adbar%2Ftrafilatura_(7k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adbar/trafilatura/pull/984)
-[![email-validator](https://img.shields.io/badge/✓_MERGED-JoshData%2Fpython--email--validator_(1.5k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JoshData/python-email-validator/pull/183)
-[![pikepdf](https://img.shields.io/badge/✓_MERGED-pikepdf%2Fpikepdf_(2.8k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pikepdf/pikepdf/pull/751)
-[![ezdxf](https://img.shields.io/badge/✓_MERGED-mozman%2Fezdxf_(1.5k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mozman/ezdxf/pull/1463)
-[![pdfannots](https://img.shields.io/badge/✓_MERGED-0xabu%2Fpdfannots_(674★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xabu/pdfannots/pull/125)
-[![svglib](https://img.shields.io/badge/✓_MERGED-deeplook%2Fsvglib_(371★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deeplook/svglib/pull/537)
-[![python-markdown2](https://img.shields.io/badge/✓_MERGED-trentm%2Fpython--markdown2_(2.8k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/trentm/python-markdown2/pull/758)
-[![marko](https://img.shields.io/badge/✓_MERGED-frostming%2Fmarko_(470★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/frostming/marko/pull/302)
-[![PyMuPDF](https://img.shields.io/badge/✓_MERGED-pymupdf%2FPyMuPDF_(11.1k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pymupdf/PyMuPDF/pull/5264)
-[![soupsieve](https://img.shields.io/badge/✓_MERGED-facelessuser%2Fsoupsieve_(272★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/facelessuser/soupsieve/pull/362)
-[![camelot](https://img.shields.io/badge/✓_MERGED-camelot--dev%2Fcamelot_(3.9k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/camelot-dev/camelot/pull/866)
-[![charset_normalizer](https://img.shields.io/badge/✓_MERGED-jawah%2Fcharset__normalizer_(811★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jawah/charset_normalizer/pull/838)
-[![narwhals](https://img.shields.io/badge/✓_MERGED-narwhals--dev%2Fnarwhals_(1.8k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/narwhals-dev/narwhals/pull/4047)
-[![OCRmyPDF](https://img.shields.io/badge/✓_MERGED-ocrmypdf%2FOCRmyPDF_(35.4k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ocrmypdf/OCRmyPDF/pull/1785)
-[![sentencepiece](https://img.shields.io/badge/✓_MERGED-google%2Fsentencepiece_(12.2k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/google/sentencepiece/pull/1393)
-[![cyclopts](https://img.shields.io/badge/✓_MERGED-BrianPugh%2Fcyclopts_(1.3k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BrianPugh/cyclopts/pull/1097)
-[![umap](https://img.shields.io/badge/✓_MERGED-lmcinnes%2Fumap_(8.3k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lmcinnes/umap/pull/1369)
-[![typeguard](https://img.shields.io/badge/✓_MERGED-agronholm%2Ftypeguard_(1.8k★)-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/agronholm/typeguard/pull/576)
+</div>
 
-**Merged per month (2026):** Jul **3** · Aug **45** · Sep **18** · Oct **116** · Nov **194** 🏆 <sub>(new record — beat October)</sub>
-
-**376 merged pull requests across 33 libraries.** Grouped by project — click any row to expand.
-
-| Library | Merged | Focus |
-|---|---|---|
-| [py-pdf/pypdf](https://github.com/py-pdf/pypdf) `10.3k★` | **87** | Reader robustness, typing, spec compliance |
-| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers) `18.9k★` | **2** | Regression tests, docs |
-| [joblib/joblib](https://github.com/joblib/joblib) `4.1k★` | **3** | Input validation, path handling |
-| [nltk/nltk](https://github.com/nltk/nltk) `14.7k★` | **1** | Regression tests, argument validation |
-| [authlib/authlib](https://github.com/authlib/authlib) `5.4k★` | **2** | OAuth correctness |
-| [fonttools/fonttools](https://github.com/fonttools/fonttools) `5.3k★` | **7** | CFF round-trip, feaLib spec compliance |
-| [py-pdf/fpdf2](https://github.com/py-pdf/fpdf2) `1.5k★` | **138** | HTML rendering robustness |
-| [python-pillow/Pillow](https://github.com/python-pillow/Pillow) `13.9k★` | **4** | Image decoder robustness |
-| [pydantic/pydantic-extra-types](https://github.com/pydantic/pydantic-extra-types) `339★` | **5** | Validation of real-world input |
-| [neuml/txtai](https://github.com/neuml/txtai) `13k★` | **2** | HTML to Markdown fidelity |
-| [kornia/kornia](https://github.com/kornia/kornia) `11.4k★` | **1** | Integer-image handling in filters |
-| [tox-dev/tox](https://github.com/tox-dev/tox) `4k★` | **1** | Configuration correctness |
-| [lepture/mistune](https://github.com/lepture/mistune) `3.1k★` | **1** | Markdown round-trip rendering |
-| [docling-project/docling-core](https://github.com/docling-project/docling-core) `294★` | **1** | Markdown serialization correctness |
-| [mindee/doctr](https://github.com/mindee/doctr) `6.4k★` | **31** | Document model robustness |
-| [adbar/trafilatura](https://github.com/adbar/trafilatura) `7k★` | **4** | Markdown output fidelity |
-| [JoshData/python-email-validator](https://github.com/JoshData/python-email-validator) `1.5k★` | **1** | RFC compliance of address parsing |
-| [pikepdf/pikepdf](https://github.com/pikepdf/pikepdf) `2.8k★` | **3** | Image extraction from real-world PDFs |
-| [mozman/ezdxf](https://github.com/mozman/ezdxf) `1.5k★` | **1** | Geometry of transformed CAD entities |
-| [0xabu/pdfannots](https://github.com/0xabu/pdfannots) `674★` | **5** | Annotation extraction from real-world PDFs |
-| [deeplook/svglib](https://github.com/deeplook/svglib) `371★` | **30** | SVG/CSS spec coverage in SVG-to-PDF conversion |
-| [trentm/python-markdown2](https://github.com/trentm/python-markdown2) `2.8k★` | **1** | Footnotes extra output |
-| [frostming/marko](https://github.com/frostming/marko) `470★` | **28** | Markdown re-rendering that keeps the same HTML |
-| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) `11.1k★` | **1** | PDF spec compliance of page labels |
-| [facelessuser/soupsieve](https://github.com/facelessuser/soupsieve) `272★` | **2** | CSS selector matching that agrees with browsers |
-| [camelot-dev/camelot](https://github.com/camelot-dev/camelot) `3.9k★` | **4** | Page selection in PDF table extraction |
-| [jawah/charset_normalizer](https://github.com/jawah/charset_normalizer) `811★` | **1** | Command-line output naming |
-| [narwhals-dev/narwhals](https://github.com/narwhals-dev/narwhals) `1.8k★` | **1** | DataFrame-library compatibility layer: histogram counts |
-| [ocrmypdf/OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) `35.4k★` | **1** | OCR pipeline input checks |
-| [google/sentencepiece](https://github.com/google/sentencepiece) `12.2k★` | **1** | Path-like arguments in the Python wrapper |
-| [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) `1.3k★` | **1** | Invalid Decimal and Fraction input as a coercion error |
-| [lmcinnes/umap](https://github.com/lmcinnes/umap) `8.3k★` | **1** | Scipy sparse array input |
-| [agronholm/typeguard](https://github.com/agronholm/typeguard) `1.8k★` | **4** | Run-time checking of collection and regex annotations |
+<details>
+<summary><b>＋ See every merged PR</b> &nbsp;·&nbsp; <code>grouped by library</code></summary>
 
 <details>
 <summary><b>py-pdf/pypdf</b> &nbsp;<code>10.3k★</code> &nbsp;—&nbsp; 87 merged &nbsp;<i>(click to expand)</i></summary>
@@ -827,412 +1235,59 @@
 
 </details>
 
-> 🔄 **In review — 63 open PRs:** fpdf2 14 · marko 6 · svglib 6 · fonttools 3 · doctr 2 · evaluate 2 · joblib 2 · mistune 2 · narwhals 2 · pdfannots 2 · pygments 2 · pypdf 2 · OCRmyPDF · babel · camelot · charset_normalizer · distlib · imagehash · kokoro-onnx · mteb · odfpy · pikepdf · pyelftools · python-jose · python-markdown2 · ragas · sentencepiece · typeguard · umap · urllib3 — [see them all](https://github.com/pulls?q=is%3Apr%20is%3Aopen%20archived%3Afalse%20author%3ARavSinghChandan%20-user%3ARavSinghChandan)
-
-*376 merged across 33 libraries the AI/ML and Python world runs on — more PRs landing over time.*
-
-</div>
+</details>
 
 ---
 
 <div align="center">
 
-## ⚙️ Stack
-
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,angular,typescript,docker,aws,postgres,redis,kafka,git&perline=12" /></a>
-
-<br/><br/>
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1d1d1f?style=flat-square&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS_+_BM25-0071e3?style=flat-square)
-![RAG](https://img.shields.io/badge/Hybrid_RAG-86b9f5?style=flat-square)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-1d1d1f?style=flat-square)
-![Claude](https://img.shields.io/badge/Claude_Anthropic-D97706?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP_Protocol-5856D6?style=flat-square)
-![NetworkX](https://img.shields.io/badge/NetworkX_DAG-34C759?style=flat-square)
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#story"><img src="./assets/banners/06-story.svg" width="880" alt="Step 6 of 7: My Story" /></a>
 
 </div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:302b63&height=4&section=header" width="100%"/>
 
 <div align="center">
 
-# 🚀 Production Projects
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#story"><img src="./assets/story.svg" width="880" alt="My story: B.Tech, software engineering, the AI shift, open source, Deloitte USI and IIT Patna" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:302b63&height=4&section=header" width="100%"/>
+<p align="center">
+<a href="https://chandan-kumar-ai-engineer.vercel.app/Chandan_Kumar_Forward_Deployed_Engineer_Resume.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logoColor=6EC63A" alt="Resume" /></a>
+&nbsp;
+<a href="https://github.com/RavSinghChandan"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/rav-chandan-kumar-singh-767374315/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logoColor=6EC63A" alt="LinkedIn" /></a>
+</p>
 
 ---
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/%E2%9C%A6%20PROJECT%20%E2%80%94%2001-7c3aed?style=for-the-badge&labelColor=0f0c29"/>
-
-## AstroIntel 360° — AI Spiritual Intelligence Platform
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular_17-DD0031?style=flat-square&logo=angular&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-302b63?style=flat-square)
-![DeepSeek](https://img.shields.io/badge/DeepSeek_LLM-00D9FF?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Tests](https://img.shields.io/badge/415_Tests_Passing-10b981?style=flat-square)
-![Status](https://img.shields.io/badge/Production_Deployed-ef4444?style=flat-square)
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#contact"><img src="./assets/banners/07-contact.svg" width="880" alt="Step 7 of 7: Contact Me" /></a>
 
 </div>
 
-18+ AI agents coordinate dynamically to generate personalised structured intelligence reports across Vedic Astrology, Numerology, Palmistry, Tarot, and Vastu Shastra — in **23 Indian languages**.
+<div align="center">
 
-<table align="center" width="100%">
-<tr>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/PROBLEM-18%2B_agents_coordinating_without_conflicts-1e1b4b?style=flat-square&labelColor=7c3aed"/></td>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/SOLVED-LangGraph_stateful_orchestration,_conditional_edges-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Multi--tenant_SaaS,_3_roles_(USER_ADMIN_SUPERADMIN)-1e1b4b?style=flat-square&labelColor=7c3aed"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-JWT_Bearer_%2B_X--API--Key_dual_auth,_76_auth_tests-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Retrieval_quality_on_spiritual_queries-1e1b4b?style=flat-square&labelColor=7c3aed"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Hybrid_RAG_%2B_Multi--Query_expansion-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-LLM_hallucination_on_sensitive_predictions-1e1b4b?style=flat-square&labelColor=7c3aed"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-G1--G5_guardrails:_rate_limit,_injection,_PII,_faithfulness-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Reports_in_23_Indian_languages-1e1b4b?style=flat-square&labelColor=7c3aed"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Language--aware_prompt_templating_%2B_dynamic_PDF_rendering-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Reliability_without_LLM_dependency-1e1b4b?style=flat-square&labelColor=7c3aed"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-415_tests,_3.6s_runtime,_mock_LLM,_zero_flakiness-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
+<img src="./assets/heads/contact.svg" width="880" alt="Let's Build Something Real. Hiring? Let's talk." />
+
+</div>
+
+<p align="center">
+<a href="mailto:ravchandan15@gmail.com"><img src="https://img.shields.io/badge/Email_me-6EC63A?style=for-the-badge&logoColor=black" alt="Email me" /></a>
+&nbsp;
+<a href="https://chandan-kumar-ai-engineer.vercel.app/Chandan_Kumar_Forward_Deployed_Engineer_Resume.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logoColor=6EC63A" alt="Resume" /></a>
+</p>
+
+<table align="center">
+<tr><td><a href="mailto:ravchandan15@gmail.com"><img src="./assets/contact/email.svg" width="284" alt="email" /></a></td><td><a href="https://www.linkedin.com/in/rav-chandan-kumar-singh-767374315/"><img src="./assets/contact/linkedin.svg" width="284" alt="linkedin" /></a></td><td><a href="https://github.com/RavSinghChandan"><img src="./assets/contact/github.svg" width="284" alt="github" /></a></td></tr>
+<tr><td><a href="https://www.youtube.com/@aiwithrav"><img src="./assets/contact/youtube.svg" width="284" alt="youtube" /></a></td><td><a href="https://www.instagram.com/ai_with_rav/"><img src="./assets/contact/instagram.svg" width="284" alt="instagram" /></a></td><td><a href="https://chandan-kumar-ai-engineer.vercel.app/Chandan_Kumar_Forward_Deployed_Engineer_Resume.pdf"><img src="./assets/contact/resume.svg" width="284" alt="resume" /></a></td></tr>
 </table>
 
 <div align="center">
 
-[![Code](https://img.shields.io/badge/View_Code-10--astro--intel-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/10-astro-intel)
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/footer.svg" width="880" alt="Footer: Chandan Kumar, Software Engineer II at Deloitte USI, IIT Patna M.S., open to roles" /></a>
 
 </div>
 
----
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/%E2%9C%A6%20PROJECT%20%E2%80%94%2002-b45309?style=for-the-badge&labelColor=1a1a2e"/>
-
-## Bench Resource Optimizer — Enterprise AI HR Platform
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular_17-DD0031?style=flat-square&logo=angular&logoColor=white)
-![HybridRAG](https://img.shields.io/badge/Hybrid_RAG-f59e0b?style=flat-square)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Tests](https://img.shields.io/badge/502_Tests_Passing-10b981?style=flat-square)
-
-</div>
-
-Enterprise-grade AI system that maps bench employees to open roles using **5-layer Hybrid RAG** — with L1+L2 semantic cache, SSE streaming, circuit breaker, and LLM-as-judge guardrails. SonarQube Quality Gate PASSED.
-
-<table align="center" width="100%">
-<tr>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/PROBLEM-Accurate_skill--to--role_matching_at_scale-1e1b4b?style=flat-square&labelColor=b45309"/></td>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/SOLVED-FAISS_%2B_BM25_%2B_RRF_%2B_HyDE_%2B_CRAG_%2B_cross--encoder_reranker-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Repeated_role_queries_hammering_the_LLM-1e1b4b?style=flat-square&labelColor=b45309"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Semantic_cache_L1_(exact_%3C1ms)_%2B_L2_(cosine_0.92)_%2B_Redis-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-CV_text_as_untrusted_input_(injection_risk)-1e1b4b?style=flat-square&labelColor=b45309"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-G2_injection_detection_LLM_never_sees_injected_payloads-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Agent_failures_cascading_to_user_timeouts-1e1b4b?style=flat-square&labelColor=b45309"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Circuit_breaker:_5_failures_opens_graceful_fallback_in_ms-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Agent_memory_lost_on_every_server_restart-1e1b4b?style=flat-square&labelColor=b45309"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Write--through_episodic_memory_to_SQLite_WAL_survives_restarts-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Slow_plan_generation_blocking_the_UI-1e1b4b?style=flat-square&labelColor=b45309"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-SSE_streaming_Angular_EventSource_TTFT_under_1.5s-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Verifying_the_entire_enterprise_stack-1e1b4b?style=flat-square&labelColor=b45309"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-502_tests_multi--model_LLM_registry_SonarQube_PASSED-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-</table>
-
-<div align="center">
-
-[![Code](https://img.shields.io/badge/View_Code-ai--engineer-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/ai-engineer)
-&nbsp;
-[![RAG Repo](https://img.shields.io/badge/01--rag--chatbot-0071e3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/01-bench-resource-optimizer)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/%E2%9C%A6%20PROJECT%20%E2%80%94%2003-065f46?style=for-the-badge&labelColor=0f172a"/>
-
-## RunbookAI — Enterprise IT Incident Response (RAGless)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular_17-DD0031?style=flat-square&logo=angular&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-302b63?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite_WAL-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![NetworkX](https://img.shields.io/badge/NetworkX_DAG-f59e0b?style=flat-square)
-![Tests](https://img.shields.io/badge/141_Tests_Passing-10b981?style=flat-square)
-![RAGless](https://img.shields.io/badge/RAGless_Architecture-ef4444?style=flat-square)
-
-</div>
-
-Enterprise IT incident response engine — **zero vectors, zero embeddings, zero hallucinated commands**. Every `kubectl` command is pulled verbatim from the database. Three completely separate knowledge panels ranked by priority for every incident.
-
-<table align="center" width="100%">
-<tr>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/PROBLEM-LLM_hallucinating_kubectl_commands_at_3_AM-1e1b4b?style=flat-square&labelColor=065f46"/></td>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/SOLVED-RAGless:_LLM_runs_ONCE_at_ingest,_SQL_returns_commands_verbatim-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Step_ordering_lost_when_documents_are_chunked-1e1b4b?style=flat-square&labelColor=065f46"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-NetworkX_DiGraph_%2B_topological_sort,_safe_order_every_time-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Engineer_doesn%27t_know:_company_runbook_or_K8s_docs%3F-1e1b4b?style=flat-square&labelColor=065f46"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-3_panels:_P1_Internal_(green)_P2_Official_(blue)_P3_Combined_(purple)-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Conflicts_between_internal_and_official_docs_undetected-1e1b4b?style=flat-square&labelColor=065f46"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Conflict_detector:_VALUE_ORDER_MISSING_EXTRA_+_severity-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Parallel_steps_run_sequentially_by_engineers-1e1b4b?style=flat-square&labelColor=065f46"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-NetworkX_parallel_groups:_Steps_4_%26_5_can_run_simultaneously-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Unauthenticated_upload,_CORS_open,_JWT_hardcoded-1e1b4b?style=flat-square&labelColor=065f46"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-JWT_required,_magic--byte_PDF_check,_ALLOWED__ORIGINS_env,_rate_limit-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-</table>
-
-<div align="center">
-
-[![Code](https://img.shields.io/badge/View_Code-ai--engineer-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/ai-engineer)
-&nbsp;
-[![Doc QA Repo](https://img.shields.io/badge/04--document--qa-0071e3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/04-runbook-ai)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/%E2%9C%A6%20PROJECT%20%E2%80%94%2004-1d4ed8?style=for-the-badge&labelColor=0f172a"/>
-
-## Agentic Growth OS — AI Marketing Intelligence
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph_5--node-302b63?style=flat-square)
-![Angular](https://img.shields.io/badge/Angular_17-DD0031?style=flat-square&logo=angular&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/DeepSeek_LLM-00D9FF?style=flat-square)
-![Self-Improving](https://img.shields.io/badge/Self--Improving_Pipeline-f59e0b?style=flat-square)
-
-</div>
-
-A LangGraph pipeline where 5 specialist agents collaborate to generate and optimise marketing campaigns — with a **learning engine** that uses past performance data to improve the next run automatically. ROI improves run over run.
-
-<table align="center" width="100%">
-<tr>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/PROBLEM-Campaign_quality_doesn%27t_improve_over_time-1e1b4b?style=flat-square&labelColor=1d4ed8"/></td>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/SOLVED-Learning_engine:_stores_CTR,_conversion,_ROI_feeds_next_run-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Budget_numbers_from_LLM_imagination-1e1b4b?style=flat-square&labelColor=1d4ed8"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Budget_agent_uses_stored_performance_history,_not_generation-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Each_agent_run_isolated_with_no_memory-1e1b4b?style=flat-square&labelColor=1d4ed8"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Shared_CampaignState_TypedDict_flows_across_all_5_nodes-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-No_way_to_measure_AI--driven_campaign_improvement-1e1b4b?style=flat-square&labelColor=1d4ed8"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-ROI_Score_tracked_per_run,_40--80%25_improvement_measured-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-</table>
-
-<div align="center">
-
-[![Code](https://img.shields.io/badge/View_Code-ai--engineer-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/ai-engineer)
-&nbsp;
-[![Agent Repo](https://img.shields.io/badge/03--ai--agent-0071e3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/03-ai-agent)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/%E2%9C%A6%20PROJECT%20%E2%80%94%2005-0e7490?style=for-the-badge&labelColor=0f172a"/>
-
-## Universal Agent — Plug-and-Play AI Platform
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph_ReAct-302b63?style=flat-square)
-![YAML](https://img.shields.io/badge/YAML_Config-cb3837?style=flat-square)
-![Angular](https://img.shields.io/badge/Angular_17-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Tests](https://img.shields.io/badge/20_Tests_Passing-10b981?style=flat-square)
-![Lock](https://img.shields.io/badge/Per--Agent_Lock%2FUnlock-f59e0b?style=flat-square)
-
-</div>
-
-An agent platform where any application can plug in an AI agent with just a YAML file — persona, tools, behaviour, all configured at runtime. Per-agent lock/unlock for token protection. Works with any model.
-
-<table align="center" width="100%">
-<tr>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/PROBLEM-Every_app_needs_its_own_agent_code-1e1b4b?style=flat-square&labelColor=0e7490"/></td>
-<td align="left" width="50%"><img src="https://img.shields.io/badge/SOLVED-YAML--configured_personas,_plug_in_done,_no_code_changes-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Runaway_agents_burning_tokens_uncontrolled-1e1b4b?style=flat-square&labelColor=0e7490"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-Per--agent_lock_endpoint:_zero_LLM_calls_while_locked-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Agent_domain_unknown_at_build_time-1e1b4b?style=flat-square&labelColor=0e7490"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-YAML_config_defines_behaviour_at_runtime,_model--agnostic-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-<tr>
-<td align="left"><img src="https://img.shields.io/badge/PROBLEM-Testing_agents_without_real_API_keys_in_CI-1e1b4b?style=flat-square&labelColor=0e7490"/></td>
-<td align="left"><img src="https://img.shields.io/badge/SOLVED-20_tests,_zero_external_dependencies,_mock_LLM_throughout-064e3b?style=flat-square&labelColor=10b981"/></td>
-</tr>
-</table>
-
-<div align="center">
-
-[![Code](https://img.shields.io/badge/View_Code-ai--engineer-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/ai-engineer)
-&nbsp;
-[![Agent Repo](https://img.shields.io/badge/03--ai--agent-0071e3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/03-ai-agent)
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:302b63&height=4&section=header" width="100%"/>
-
-<div align="center">
-
-## 📚 Senior AI Engineer — 15-Module Study Path
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:302b63&height=4&section=header" width="100%"/>
-
-<div align="center">
-
-![M01](https://img.shields.io/badge/01-AI_Fundamentals-6366f1?style=flat-square)
-![M02](https://img.shields.io/badge/02-LLM_Core-7c3aed?style=flat-square)
-![M03](https://img.shields.io/badge/03-RAG_Systems-0071e3?style=flat-square)
-![M04](https://img.shields.io/badge/04-Agentic_AI-065f46?style=flat-square)
-![M05](https://img.shields.io/badge/05-AI_System_Design-b45309?style=flat-square)
-![M06](https://img.shields.io/badge/06-MLOps-1d4ed8?style=flat-square)
-![M07](https://img.shields.io/badge/07-Real--Time_AI-0e7490?style=flat-square)
-![M08](https://img.shields.io/badge/08-Frameworks-4f46e5?style=flat-square)
-![M09](https://img.shields.io/badge/09-Projects_%26_Storytelling-dc2626?style=flat-square)
-![M10](https://img.shields.io/badge/10-Advanced_Topics-059669?style=flat-square)
-![M11](https://img.shields.io/badge/11-Interview_Mastery-d97706?style=flat-square)
-![M12](https://img.shields.io/badge/12-Java_Spring_Bridge-6b7280?style=flat-square)
-![M13](https://img.shields.io/badge/13-Regex_%26_Parsing-9333ea?style=flat-square)
-![M14](https://img.shields.io/badge/14-Vectorless_AI-ef4444?style=flat-square)
-![M15](https://img.shields.io/badge/15-MCP_Protocol-0071e3?style=flat-square)
-
-<br/>
-
-[![Study Path](https://img.shields.io/badge/Full_Study_Path-ai--engineer/senior--ai--engineer-24292e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RavSinghChandan/ai-engineer/tree/main/senior-ai-engineer)
-
-</div>
-
----
-
-<div align="center">
-
-## 🗂️ Repository Index
-
-[![01-bench-resource-optimizer](https://img.shields.io/badge/01--rag--chatbot-Hybrid_RAG_Pipeline-0071e3?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/01-bench-resource-optimizer)
-&nbsp;
-[![02-senior-ai-engineer-study-path](https://img.shields.io/badge/02--fine--tuning--llm-Prompt_Versioning_%26_LoRA-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/02-senior-ai-engineer-study-path)
-&nbsp;
-[![03-ai-agent](https://img.shields.io/badge/03--ai--agent-LangGraph_ReAct_%26_Universal_Agent-065f46?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/03-ai-agent)
-
-[![04-runbook-ai](https://img.shields.io/badge/04--document--qa-RunbookAI_RAGless_Pipeline-b45309?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/04-runbook-ai)
-&nbsp;
-[![05-langchain-langraph-projects](https://img.shields.io/badge/05--multimodal--rag-Text_%2B_Image_%2B_Chart_Extraction-1d4ed8?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/05-langchain-langraph-projects)
-&nbsp;
-[![06-mlops-and-infra](https://img.shields.io/badge/06--mlops--pipeline-RAGAS_%26_CI%2FCD_%26_SonarQube-0e7490?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/06-mlops-and-infra)
-
-[![07-ai-system-design](https://img.shields.io/badge/07--ai--system--design-Senior_Design_Patterns_%26_MCP-4f46e5?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/07-ai-system-design)
-&nbsp;
-[![08-associate-path](https://img.shields.io/badge/08--kaggle--projects-Associate_AI_Path_%2B_Interview_%2B_AWS_Infra-dc2626?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/08-associate-ai-engineer-path)
-&nbsp;
-[![09-open-source](https://img.shields.io/badge/09--open--source--contributions-LangChain_%26_LangGraph_%26_Community-059669?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/09-ai-with-rav-platform)
-
-[![10-astro-intel](https://img.shields.io/badge/10--astro--intel-AstroIntel_360°_18%2B_Agents_23_Languages-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/10-astro-intel)
-&nbsp;
-[![11-salesflow-ai](https://img.shields.io/badge/11--salesflow--ai-SalesFlow_AI_%2B_AI_Report_App-e11d48?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/11-salesflow-ai)
-&nbsp;
-[![12-angular-frontend-apps](https://img.shields.io/badge/12--frontend--apps-Portfolio_%2B_AI_Blueprint_%2B_AI_With_Rav-0e7490?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/12-angular-frontend-apps)
-
-[![monorepo](https://img.shields.io/badge/ai--engineer_(all_projects_monorepo)-1d1d1f?style=flat-square&logo=github&logoColor=white)](https://github.com/RavSinghChandan/ai-engineer)
-
-</div>
-
----
-
-<div align="center">
-
-## 📡 #100DaysOfAI &nbsp;·&nbsp; Follow the journey
-
-[![Instagram](https://img.shields.io/badge/Instagram-@aiwithrav-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aiwithrav)
-&nbsp;
-[![YouTube](https://img.shields.io/badge/YouTube-@aiwithrav-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aiwithrav)
-&nbsp;
-[![X](https://img.shields.io/badge/X-@aiwithrav-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aiwithrav)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-chandankumar--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chandankumar-ai/)
-
-</div>
-
----
-
-<div align="center">
-
-## 🎯 Open To
-
-[![Agentic AI Engineer](https://img.shields.io/badge/Agentic_AI_Engineer-0071e3?style=for-the-badge)](https://www.linkedin.com/in/chandankumar-ai/)
-&nbsp;
-[![Applied AI Engineer](https://img.shields.io/badge/Applied_AI_Engineer-7c3aed?style=for-the-badge)](https://www.linkedin.com/in/chandankumar-ai/)
-&nbsp;
-[![AI Platform Engineer](https://img.shields.io/badge/AI_Platform_Engineer-065f46?style=for-the-badge)](https://www.linkedin.com/in/chandankumar-ai/)
-&nbsp;
-[![Founding Engineer](https://img.shields.io/badge/Founding_Engineer-b45309?style=for-the-badge)](mailto:ravchandan15@gmail.com)
-
-<br/>
-
-> *"AI is not magic. Reliable systems are engineered."*
-
-</div>
-
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d1d1f,50:0071e3,100:000000&height=140&section=footer&text=Building+in+public.+%23100DaysOfAI+%E2%80%94+@aiwithrav&fontSize=18&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/></a>
+<p align="center"><sub><a href="https://chandan-kumar-ai-engineer.vercel.app/#projects">Projects</a> &nbsp;·&nbsp; <a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers">Proof</a> &nbsp;·&nbsp; <a href="https://chandan-kumar-ai-engineer.vercel.app/#experience">Experience</a> &nbsp;·&nbsp; <a href="https://chandan-kumar-ai-engineer.vercel.app/#skills">How I Work</a> &nbsp;·&nbsp; <a href="https://chandan-kumar-ai-engineer.vercel.app/#opensource">Open Source</a> &nbsp;·&nbsp; <a href="https://chandan-kumar-ai-engineer.vercel.app/#story">Story</a> &nbsp;·&nbsp; <a href="https://chandan-kumar-ai-engineer.vercel.app/#contact">Contact</a></sub></p>

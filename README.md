@@ -24,6 +24,12 @@
 
 </div>
 
+<div align="center">
+
+🎓 **M.S. in Artificial Intelligence & Cyber Security, [IIT Patna](https://www.iitp.ac.in/)** &nbsp;·&nbsp; enrolled, from Jan 2027
+
+</div>
+
 ---
 
 <div align="center">

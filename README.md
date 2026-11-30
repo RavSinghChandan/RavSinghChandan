@@ -80,7 +80,7 @@
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="390 merged pull requests across 35 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 208" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="392 merged pull requests across 36 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 210" /></a>
 
 </div>
 
@@ -160,6 +160,8 @@
   <a href="https://github.com/Salamek/cron-descriptor/pull/132"><img src="./assets/cron-descriptor-logo.svg" height="46" alt="cron-descriptor" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/pytest-dev/pyfakefs/pull/1381"><img src="./assets/pyfakefs-logo.png" height="46" alt="pyfakefs" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/embeddings-benchmark/mteb/pull/6008"><img src="./assets/mteb-logo.png" height="46" alt="MTEB" /></a>
 </p>
 
 </div>

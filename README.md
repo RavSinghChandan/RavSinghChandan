@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/typing.svg" width="900" alt="Agentic AI Engineer. I take AI from problem to production. Cyber Team, Deloitte USI, Bengaluru. M.S. in AI and Cyber Security, IIT Patna, Pursuing, from Jan 2027." /></a>
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/typing.svg" width="560" alt="Agentic AI Engineer. I take AI from problem to production. Cyber Team, Deloitte USI, Bengaluru. M.S. in AI and Cyber Security, IIT Patna, Pursuing, from Jan 2027." /></a>
 
 </div>
 

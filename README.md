@@ -80,7 +80,7 @@
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="377 merged pull requests across 33 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 195" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="379 merged pull requests across 34 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 197" /></a>
 
 </div>
 
@@ -156,6 +156,8 @@
   <a href="https://github.com/lmcinnes/umap/pull/1369"><img src="./assets/umap-logo.png" height="46" alt="UMAP" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/agronholm/typeguard/pull/576"><img src="./assets/typeguard-logo.svg" height="46" alt="typeguard" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Salamek/cron-descriptor/pull/132"><img src="./assets/cron-descriptor-logo.svg" height="46" alt="cron-descriptor" /></a>
 </p>
 
 </div>

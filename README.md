@@ -80,7 +80,7 @@
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="384 merged pull requests across 34 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 202" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="387 merged pull requests across 35 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 205" /></a>
 
 </div>
 
@@ -158,6 +158,8 @@
   <a href="https://github.com/agronholm/typeguard/pull/576"><img src="./assets/typeguard-logo.svg" height="46" alt="typeguard" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/Salamek/cron-descriptor/pull/132"><img src="./assets/cron-descriptor-logo.svg" height="46" alt="cron-descriptor" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/pytest-dev/pyfakefs/pull/1381"><img src="./assets/pyfakefs-logo.png" height="46" alt="pyfakefs" /></a>
 </p>
 
 </div>

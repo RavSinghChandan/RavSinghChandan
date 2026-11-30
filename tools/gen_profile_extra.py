@@ -19,8 +19,8 @@ PORTFOLIO_PHOTO = os.path.join(REPO, "..", "portfolio-app", "public", "chandan-p
 PHOTO = PORTFOLIO_PHOTO if os.path.exists(PORTFOLIO_PHOTO) else os.path.join(REPO, "chandan.jpeg")
 
 # Open-source numbers shown in the stats card. Update when they change.
-MERGED, LIBS = 387, 35
-MONTHS = [("Jul", 3), ("Aug", 45), ("Sep", 18), ("Oct", 116), ("Nov", 205)]
+MERGED, LIBS = 388, 35
+MONTHS = [("Jul", 3), ("Aug", 45), ("Sep", 18), ("Oct", 116), ("Nov", 206)]
 TOP_LIBS = "fpdf2 · pypdf · doctr · svglib · marko · fonttools"
 FACT_TESTS = 637
 

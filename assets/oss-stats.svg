@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="379 merged pull requests across 34 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 197">
-<title>379 merged pull requests across 34 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 197</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="381 merged pull requests across 34 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 199">
+<title>381 merged pull requests across 34 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 199</title>
 <defs></defs>
 <style>.bar2{transform-box:fill-box;transform-origin:bottom;animation:bar2 1.3s cubic-bezier(.2,.8,.2,1)}@keyframes bar2{from{transform:scaleY(0)}}</style>
 <rect x="0" y="0" width="900" height="292" rx="12" fill="#0b0b0b" stroke="#242424" />
 <rect width="4" height="292" rx="2" fill="#6EC63A"/>
 <text x="36.0" y="50.0" font-size="12" fill="#a7a8aa" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" letter-spacing="1.6">MERGED INTO AI / ML LIBRARIES</text>
-<text x="34.0" y="130.0" font-size="84" fill="#6EC63A" font-weight="800" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >379</text>
+<text x="34.0" y="130.0" font-size="84" fill="#6EC63A" font-weight="800" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >381</text>
 <text x="40.0" y="166.0" font-size="20" fill="#f2f2f2" font-weight="700" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >merged pull requests</text>
 <text x="40.0" y="198.0" font-size="17" fill="#a7a8aa" font-weight="400" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >across 34 libraries</text>
 <text x="40.0" y="238.0" font-size="14" fill="#cfd6cb" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >fpdf2 · pypdf · doctr</text>
@@ -15,16 +15,16 @@
 <rect x="440" y="224.0" width="56" height="4.0" rx="3" fill="#00ABAB" fill-opacity="0.55" class="bar2" style="animation-delay:0.0s"/>
 <text x="468.0" y="216.0" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >3</text>
 <text x="468.0" y="248.0" font-size="12" fill="#a7a8aa" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Jul</text>
-<rect x="518" y="193.7" width="56" height="34.3" rx="3" fill="#62B5E5" fill-opacity="0.66" class="bar2" style="animation-delay:0.18s"/>
-<text x="546.0" y="185.7" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >45</text>
+<rect x="518" y="194.1" width="56" height="33.9" rx="3" fill="#62B5E5" fill-opacity="0.66" class="bar2" style="animation-delay:0.18s"/>
+<text x="546.0" y="186.1" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >45</text>
 <text x="546.0" y="248.0" font-size="12" fill="#a7a8aa" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Aug</text>
-<rect x="596" y="214.3" width="56" height="13.7" rx="3" fill="#FFB81C" fill-opacity="0.78" class="bar2" style="animation-delay:0.36s"/>
-<text x="624.0" y="206.3" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >18</text>
+<rect x="596" y="214.4" width="56" height="13.6" rx="3" fill="#FFB81C" fill-opacity="0.78" class="bar2" style="animation-delay:0.36s"/>
+<text x="624.0" y="206.4" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >18</text>
 <text x="624.0" y="248.0" font-size="12" fill="#a7a8aa" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Sep</text>
-<rect x="674" y="139.7" width="56" height="88.3" rx="3" fill="#B28DFF" fill-opacity="0.89" class="bar2" style="animation-delay:0.54s"/>
-<text x="702.0" y="131.7" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >116</text>
+<rect x="674" y="140.6" width="56" height="87.4" rx="3" fill="#B28DFF" fill-opacity="0.89" class="bar2" style="animation-delay:0.54s"/>
+<text x="702.0" y="132.6" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >116</text>
 <text x="702.0" y="248.0" font-size="12" fill="#a7a8aa" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Oct</text>
 <rect x="752" y="78.0" width="56" height="150.0" rx="3" fill="#6EC63A" fill-opacity="1.00" class="bar2" style="animation-delay:0.72s"/>
-<text x="780.0" y="70.0" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >197</text>
+<text x="780.0" y="70.0" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >199</text>
 <text x="780.0" y="248.0" font-size="12" fill="#a7a8aa" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Nov</text>
 </svg>

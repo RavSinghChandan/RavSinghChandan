@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/typing.svg" width="560" alt="Agentic AI Engineer. I take AI from problem to production. Cyber Team, Deloitte USI, Bengaluru. M.S. in AI and Cyber Security, IIT Patna, Pursuing, from Jan 2027." /></a>
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/typing.svg" width="560" alt="Agentic AI Engineer. I take AI from problem to production. Cyber Team, Deloitte USI, Bengaluru. M.S. in AI and Cyber Security, IIT Patna, Pursuing." /></a>
 
 </div>
 
@@ -22,7 +22,7 @@
 
 <div align="center">
 
-<a href="https://www.iitp.ac.in/"><img src="./assets/iitp-card.svg" width="860" alt="M.S. in Artificial Intelligence and Cyber Security, Indian Institute of Technology Patna. Pursuing, from Jan 2027." /></a>
+<a href="https://www.iitp.ac.in/"><img src="./assets/iitp-card.svg" width="860" alt="M.S. in Artificial Intelligence and Cyber Security, Indian Institute of Technology Patna. Pursuing." /></a>
 
 </div>
 

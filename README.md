@@ -8,10 +8,6 @@
 
 <br/>
 
-<div align="center">
-
-<div align="center">
-
 <p align="center">
 <a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/social/portfolio.png" height="68" alt="Portfolio" title="Portfolio" /></a>
 &nbsp;&nbsp;&nbsp;
@@ -24,8 +20,6 @@
 <a href="mailto:ravchandan15@gmail.com"><img src="./assets/social/gmail.svg" height="68" alt="Gmail" title="Gmail" /></a>
 </p>
 
-</div>
-
 <div align="center">
 
 <a href="https://www.iitp.ac.in/"><img src="./assets/iitp-card.svg" width="860" alt="M.S. in Artificial Intelligence and Cyber Security, Indian Institute of Technology Patna. Pursuing, from Jan 2027." /></a>
@@ -34,11 +28,18 @@
 
 ---
 
-<div align="center">
+<h2 align="center">What I work on</h2>
 
-<img src="./assets/heads/projects.svg" width="880" alt="Projects: Systems I have built" />
+<p align="center">
+<b>Agentic AI</b> &nbsp;·&nbsp; LangGraph, multi-agent systems, tool calling<br/>
+<b>AI security</b> &nbsp;·&nbsp; prompt-injection defence, PII protection, output validation, guardrails, JWT / RBAC<br/>
+<b>RAG and evaluation</b> &nbsp;·&nbsp; hybrid retrieval, reranking, LLM evals, model comparison<br/>
+<b>Production engineering</b> &nbsp;·&nbsp; Python, Java, FastAPI, Kafka, Redis, Docker, AWS
+</p>
 
-</div>
+---
+
+<h2 align="center">Flagship projects</h2>
 
 <div align="center">
 
@@ -47,16 +48,8 @@
 </div>
 
 <p align="center">
-<a href="https://aurawithrav.com"><img src="https://img.shields.io/badge/Visit_Live_Product-aurawithrav.com-6EC63A?style=for-the-badge&logoColor=black" alt="Visit Live Product-aurawithrav.com" /></a>
-&nbsp;
-<a href="https://github.com/RavSinghChandan"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+<a href="https://aurawithrav.com"><img src="https://img.shields.io/badge/Visit_Live_Product-aurawithrav.com-6EC63A?style=for-the-badge&logoColor=black" alt="Visit Live Product, aurawithrav.com" /></a>
 </p>
-
-<div align="center">
-
-<a href="https://aurawithrav.com"><img src="./assets/projects/01-aura-with-rav-demo.webp" width="880" alt="Walkthrough of Aura with Rav" /></a>
-
-</div>
 
 <div align="center">
 
@@ -65,43 +58,25 @@
 </div>
 
 <p align="center">
-<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="https://img.shields.io/badge/Live_Demo-on_my_portfolio-6EC63A?style=for-the-badge&logoColor=black" alt="Live Demo-on my portfolio" /></a>
-&nbsp;
-<a href="https://github.com/RavSinghChandan"><img src="https://img.shields.io/badge/GitHub-source-111111?style=for-the-badge&logoColor=6EC63A&logo=github" alt="GitHub-source" /></a>
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="https://img.shields.io/badge/Live_Demo-on_my_portfolio-6EC63A?style=for-the-badge&logoColor=black" alt="Live demo on my portfolio" /></a>
 </p>
-
-<div align="center">
-
-<a href="https://chandan-kumar-ai-engineer.vercel.app/#projects"><img src="./assets/projects/02-bench-resource-optimizer-demo.webp" width="880" alt="Walkthrough of Bench Resource Optimizer" /></a>
-
-</div>
 
 ---
 
-<div align="center">
-
-<img src="./assets/heads/proof.svg" width="880" alt="Engineering Proof" />
-
-</div>
+<h2 align="center">Engineering proof</h2>
 
 <p align="center">
 <a href="https://aurawithrav.com"><img src="./assets/proof/live.svg" width="284" alt="Shipped: live AI products" /></a>
-<a href="https://github.com/RavSinghChandan/ai-engineer"><img src="./assets/proof/integrated.svg" width="284" alt="Integrated: 4 apps, 1 engine" /></a>
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/proof/trusted.svg" width="284" alt="Trusted: 370+ merged PRs" /></a>
+<a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/proof/secure.svg" width="284" alt="Secure: G1 to G5 guardrails" /></a>
 </p>
 <p align="center">
 <a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/proof/fast.svg" width="284" alt="Fast: 78s to 4s" /></a>
-<a href="https://chandan-kumar-ai-engineer.vercel.app/#by-numbers"><img src="./assets/proof/secure.svg" width="284" alt="Secure: G1 to G5 guardrails" /></a>
 <a href="https://github.com/RavSinghChandan/ai-engineer"><img src="./assets/proof/reliable.svg" width="284" alt="Reliable: 637 tests" /></a>
 </p>
 
 ---
 
-<div align="center">
-
-<img src="./assets/heads/opensource.svg" width="880" alt="Open Source" />
-
-</div>
+<h2 align="center">Open source</h2>
 
 <div align="center">
 
@@ -187,8 +162,6 @@
 
 ---
 
-<div align="center">
-
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/footer.svg" width="880" alt="Footer: Chandan Kumar, Software Engineer II at Deloitte USI, IIT Patna M.S., open to roles" /></a>
-
-</div>
+<p align="center">
+<b>Open to roles</b> &nbsp;·&nbsp; <a href="mailto:ravchandan15@gmail.com">ravchandan15@gmail.com</a> &nbsp;·&nbsp; <a href="https://chandan-kumar-ai-engineer.vercel.app">Portfolio</a>
+</p>

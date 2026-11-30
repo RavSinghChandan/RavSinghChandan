@@ -6,6 +6,6 @@
 <rect x="0.5" y="0.5" width="899" height="149" rx="12" fill="none" stroke="#242424"/>
 <rect x="32" y="30" width="30" height="2" fill="#6EC63A"/><text x="74.0" y="36.0" font-size="12" fill="#6EC63A" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" letter-spacing="2">OPEN SOURCE</text>
 <text x="32.0" y="90.0" font-size="46" fill="#ffffff" font-weight="800" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" class="rise">Open Source</text>
-<text x="32.0" y="122.0" font-size="17" fill="#a7a8aa" font-weight="400" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" class="rise2">376 merged PRs · fpdf2 · pypdf · doctr · svglib · marko · fonttools</text>
+<text x="32.0" y="122.0" font-size="17" fill="#a7a8aa" font-weight="400" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" class="rise2">377 merged PRs · fpdf2 · pypdf · doctr · svglib · marko · fonttools</text>
 <rect x="32" y="136" width="120" height="3" rx="1.5" fill="#6EC63A" class="uline"/>
 </svg>

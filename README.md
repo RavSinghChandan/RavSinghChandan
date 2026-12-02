@@ -80,7 +80,7 @@
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="410 merged pull requests across 36 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 200, Dec 28" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="414 merged pull requests across 37 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 200, Dec 32" /></a>
 
 </div>
 
@@ -162,6 +162,8 @@
   <a href="https://github.com/pytest-dev/pyfakefs/pull/1381"><img src="./assets/pyfakefs-logo.png" height="46" alt="pyfakefs" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/embeddings-benchmark/mteb/pull/6008"><img src="./assets/mteb-logo.png" height="46" alt="MTEB" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/dgilland/pydash/pull/512"><img src="./assets/pydash-logo.svg" height="46" alt="pydash" /></a>
 </p>
 
 </div>

@@ -80,7 +80,7 @@
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="475 merged pull requests across 43 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 200, Dec 93" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="482 merged pull requests across 43 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 200, Dec 100" /></a>
 
 </div>
 

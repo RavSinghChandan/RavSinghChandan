@@ -1,0 +1,15 @@
+{
+  "Google": {
+    "merged": {
+      "sentencepiece": 3,
+      "textfsm": 1
+    },
+    "open": 6
+  },
+  "Meta": {
+    "merged": {
+      "nevergrad": 1
+    },
+    "open": 2
+  }
+}

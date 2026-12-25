@@ -86,6 +86,12 @@
 
 <div align="center">
 
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged+org%3Agoogle+org%3Afacebookresearch"><img src="./assets/bigtech.svg" width="880" alt="5 pull requests merged into Google and Meta open source: 4 in Google (sentencepiece, textfsm), 1 in Meta (nevergrad)" /></a>
+
+</div>
+
+<div align="center">
+
 <a href="https://github.com/neuml/txtai/releases/tag/v9.15.0"><img src="./assets/txtai.svg" width="880" alt="Recognised by txtai: featured in the v9.15.0 release, two PRs credited, LinkedIn recommendation from its creator" /></a>
 
 </div>

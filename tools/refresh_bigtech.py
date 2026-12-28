@@ -10,8 +10,9 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 AUTHOR = "RavSinghChandan"
 COMPANIES = {
-    "Google": ["google", "google-deepmind", "google-research", "googleapis"],
-    "Meta": ["facebookresearch", "facebook", "meta-llama"],
+    "Google": ["google", "google-deepmind", "google-research", "googleapis", "GoogleCloudPlatform",
+               "jax-ml", "abseil", "tensorflow"],
+    "Meta": ["facebookresearch", "facebook", "meta-llama", "meta-pytorch", "meta"],
 }
 
 

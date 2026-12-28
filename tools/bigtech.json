@@ -2,14 +2,15 @@
   "Google": {
     "merged": {
       "sentencepiece": 3,
+      "jax": 1,
       "textfsm": 1
     },
-    "open": 9
+    "open": 13
   },
   "Meta": {
     "merged": {
       "nevergrad": 1
     },
-    "open": 2
+    "open": 3
   }
 }

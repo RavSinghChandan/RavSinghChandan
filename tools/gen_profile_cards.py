@@ -296,7 +296,7 @@ def proof():
 def stack():
     cw, ch, gap = 436, 304, 20
     specs = [
-        ("Agentic AI Engineering", GREEN, ["LangGraph", "LangChain", "Multi-agent", "Tool calling"], "think → tool → observe → answer", "loop"),
+        ("Cyber AI Engineering", GREEN, ["LangGraph", "LangChain", "Multi-agent", "Tool calling"], "think → tool → observe → answer", "loop"),
         ("Enterprise Integration", AMBER, ["REST APIs", "SDKs", "JWT / RBAC", "Multi-tenant"], "fits existing systems", "chain"),
         ("Production Engineering", AMBER, ["Testing", "Caching", "Circuit breakers", "Observability"], "live · checking…", "pipe"),
         ("AI Security", RED, ["Prompt-injection defense", "PII protection", "Output validation", "Secure tool use"], "attacks blocked · data hidden", "sec"),
@@ -380,7 +380,7 @@ def how_i_work():
 
 # ───────────────────────────── experience ─────────────────────────────
 JOBS = [
-    ("Deloitte USI", "Software Engineer II · Agentic AI & AI Security · Bengaluru, India", "Sep 2026 – Present", "2 mo · and counting",
+    ("Deloitte USI", "Software Engineer II · Cyber AI & AI Security · Bengaluru, India", "Sep 2026 – Present", "2 mo · and counting",
      ["AI agents for engineering and security teams.", "Enterprise agent platform, built to be safe."], True, 0.12),
     ("Infosys — Bank of America", "Senior Software Engineer · Pune, India", "Nov 2025 – Sep 2026", "10 mo",
      ["LLM automation for banking workflows.", "Kafka microservices, 40% more efficient."], False, 0.38),

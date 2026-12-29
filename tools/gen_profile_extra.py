@@ -68,7 +68,7 @@ def hero():
     b.append(f'<rect x="40" y="96" width="350" height="34" rx="6" fill="{GREEN}" fill-opacity="0.10" stroke="{GREEN}" stroke-opacity="0.5"/>'
              f'<circle cx="58" cy="113" r="4" fill="{GREEN}" class="blink"/>' + T(72, 118, "Cyber Team · Deloitte USI · Bengaluru", 13, "#e8efe4", 500, "start", True))
     b.append(T(38, 214, "Chandan Kumar", 70, "#ffffff", 800))
-    b.append(T(40, 262, "Agentic AI Engineer", 28, GREEN, 700))
+    b.append(T(40, 262, "Cyber AI Engineer", 28, GREEN, 700))
     b.append(T(40, 308, "I take AI from problem to production.", 23, "#f0f0f0", 400))
     lines = ["Multi-Agent Orchestration with LangGraph", "Hybrid RAG: FAISS + BM25 + HyDE + CRAG", "G1–G5 production guardrails, built and running",
              "SSE Streaming · Kafka · Redis · JWT Auth", f"{FACT_TESTS} tests passing in under 4 s"]
@@ -120,7 +120,7 @@ def hero():
     defs = (f'<radialGradient id="g1" cx="0.12" cy="0.25" r="0.55"><stop offset="0" stop-color="{GREEN}" stop-opacity="0.20"/><stop offset="1" stop-color="{GREEN}" stop-opacity="0"/></radialGradient>'
             f'<radialGradient id="g2" cx="0.85" cy="0.9" r="0.5"><stop offset="0" stop-color="{TEAL}" stop-opacity="0.16"/><stop offset="1" stop-color="{TEAL}" stop-opacity="0"/></radialGradient>'
             f'<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="{GREEN}" stroke-opacity="0.07"/></pattern>')
-    write("hero.svg", svg(W, h + 0, "\n".join(b), "Chandan Kumar, Agentic AI Engineer, Deloitte USI cyber team. I take AI from problem to production.", css, defs))
+    write("hero.svg", svg(W, h + 0, "\n".join(b), "Chandan Kumar, Cyber AI Engineer, Deloitte USI cyber team. I take AI from problem to production.", css, defs))
 
 
 # ───────────────────────────── open source stats ─────────────────────────────
@@ -174,7 +174,7 @@ def txtai():
 def story():
     chapters = [("B", "First Chapter", "B.Tech", "2018", RED), ("S", "Software Engineering", "Java · Spring Boot", "2022", TEAL),
                 ("A", "The AI Shift", "Python · LLMs · RAG", "2023–25", AMBER), ("O", "Open Source", "Real PRs", "2025–26", GREEN),
-                ("D", "Deloitte USI", "Agentic AI & Security", "NOW", BLUE)]
+                ("D", "Deloitte USI", "Cyber AI & Security", "NOW", BLUE)]
     strip_h, cw = 132, W / 5
     b = [f'<rect width="{W}" height="{strip_h}" rx="10" fill="{CARD}" stroke="{LINE}"/>']
     for i, (ic, t, sub, yr, col) in enumerate(chapters):

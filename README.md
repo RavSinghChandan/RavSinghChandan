@@ -1,8 +1,8 @@
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/banner.svg" width="100%" alt="Chandan Kumar, Agentic AI Engineer, Cyber Team, Deloitte USI, Bengaluru" /></a>
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/banner.svg" width="100%" alt="Chandan Kumar, Cyber AI Engineer, Cyber Team, Deloitte USI, Bengaluru" /></a>
 
 <div align="center">
 
-<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/typing.svg" width="560" alt="Agentic AI Engineer. I take AI from problem to production. Cyber Team, Deloitte USI, Bengaluru. M.S. in AI and Cyber Security, IIT Patna, Pursuing." /></a>
+<a href="https://chandan-kumar-ai-engineer.vercel.app"><img src="./assets/typing.svg" width="560" alt="Cyber AI Engineer. I take AI from problem to production. Cyber Team, Deloitte USI, Bengaluru. M.S. in AI and Cyber Security, IIT Patna, Pursuing." /></a>
 
 </div>
 
@@ -31,7 +31,7 @@
 <h2 align="center">What I work on</h2>
 
 <p align="center">
-<b>Agentic AI</b> &nbsp;·&nbsp; LangGraph, multi-agent systems, tool calling<br/>
+<b>Cyber AI</b> &nbsp;·&nbsp; LangGraph, multi-agent systems, tool calling<br/>
 <b>AI security</b> &nbsp;·&nbsp; prompt-injection defence, PII protection, output validation, guardrails, JWT / RBAC<br/>
 <b>RAG and evaluation</b> &nbsp;·&nbsp; hybrid retrieval, reranking, LLM evals, model comparison<br/>
 <b>Production engineering</b> &nbsp;·&nbsp; Python, Java, FastAPI, Kafka, Redis, Docker, AWS

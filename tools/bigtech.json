@@ -5,10 +5,11 @@
       "jax": 1,
       "textfsm": 1
     },
-    "open": 13
+    "open": 25
   },
   "Meta": {
     "merged": {
+      "ThreatExchange": 1,
       "nevergrad": 1
     },
     "open": 3

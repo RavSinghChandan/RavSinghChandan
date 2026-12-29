@@ -2,16 +2,18 @@
   "Google": {
     "merged": {
       "sentencepiece": 3,
+      "cluster-toolkit": 1,
       "jax": 1,
+      "professional-services-data-validator": 1,
       "textfsm": 1
     },
-    "open": 25
+    "open": 24
   },
   "Meta": {
     "merged": {
       "ThreatExchange": 1,
       "nevergrad": 1
     },
-    "open": 3
+    "open": 5
   }
 }

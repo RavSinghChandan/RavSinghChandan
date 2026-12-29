@@ -293,31 +293,40 @@ META_LOGO = f'<path fill="#0866FF" d="{META_D}"/>'
 def bigtech():
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bigtech.json")) as fh:
         data = json.load(fh)
-    h, pw, ph, py = 336, 408, 218, 70
+    pw, ph, py = 408, 218, 70
+    h = 336 + ph + 12
+
+    def img(name, mime):
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", name), "rb") as fh:
+            uri = f"data:{mime};base64," + base64.b64encode(fh.read()).decode()
+        return f'<image href="{uri}" width="46" height="46" preserveAspectRatio="xMidYMid meet"/>'
+
     b = [card_rect(0, 0, W, h, LINE, CARD, 12), f'<rect width="4" height="{h}" rx="2" fill="{GREEN}"/>',
-         T(36, 44, "MERGED INTO GOOGLE AND META OPEN SOURCE", 12, MUTED, 700, "start", True, 'letter-spacing="1.6"')]
+         T(36, 44, "MERGED INTO GOOGLE, META, AWS AND HUGGING FACE OPEN SOURCE", 12, MUTED, 700, "start", True, 'letter-spacing="1.6"')]
     total = sum(sum(v["merged"].values()) for v in data.values())
-    parts = [("Google", GOOGLE_G, 36, "google"), ("Meta", META_LOGO, 36 + pw + 12, "facebookresearch")]
-    for name, logo, x, owner in parts:
+    parts = [("Google", GOOGLE_G, 2.1), ("Meta", META_LOGO, 2.3),
+             ("AWS", img("aws-logo.jpg", "image/jpeg"), 1), ("Hugging Face", img("huggingface-logo.svg", "image/svg+xml"), 1)]
+    for k, (name, logo, scale) in enumerate(parts):
+        x, py = 36 + (k % 2) * (pw + 12), 70 + (k // 2) * (ph + 12)
         info = data[name]
         n = sum(info["merged"].values())
         b.append(card_rect(x, py, pw, ph, "#1d3a14", "#070b07", 10))
-        b.append(f'<g transform="translate({x+26},{py+26}) scale({2.1 if name == "Google" else 2.3})">{logo}</g>')
+        b.append(f'<g transform="translate({x+26},{py+26}) scale({scale})">{logo}</g>')
         b.append(T(x + 92, py + 62, name, 26, "#fff", 800))
         b.append(T(x + 28, py + 150, str(n), 76, GREEN, 800, "start", True))
         b.append(T(x + 32, py + 178, "merged pull requests", 15, "#f2f2f2", 700))
         b.append(T(x + 32, py + 200, "in " + name + " repositories", 13, MUTED, 400))
-        rx_ = x + 232
+        rx_ = x + 198
         b.append(T(rx_, py + 112, "MERGED IN", 11, MUTED, 700, "start", True, 'letter-spacing="1.4"'))
-        for i, (repo, c) in enumerate(list(info["merged"].items())[:4]):
-            y = py + 138 + i * 24
+        for i, (repo, c) in enumerate(list(info["merged"].items())[:5]):
+            y = py + 132 + i * 20
             b.append(f'<circle cx="{rx_+5}" cy="{y-5}" r="3.5" fill="{GREEN}"/>')
-            b.append(T(rx_ + 18, y, repo, 14, "#e6e6e6", 500, "start", True)
-                     + (T(x + pw - 22, y, f"x{c}", 14, GREEN, 700, "end", True) if c > 1 else ""))
-    foot = "  ·  ".join(f'{info["open"]} more under review in {nm}' for nm, info in data.items() if info["open"])
+            b.append(T(rx_ + 16, y, repo.replace("professional-services-", ""), 13, "#e6e6e6", 500, "start", True)
+                     + (T(x + pw - 10, y, f"x{c}", 14, GREEN, 700, "end", True) if c > 1 else ""))
+    foot = "Under review:  " + "  ·  ".join(f'{info["open"]} in {nm}' for nm, info in data.items() if info["open"])
     b.append(T(36, h - 20, foot, 12.5, MUTED, 400, "start", True))
     write("bigtech.svg", svg(W, h, "\n".join(b),
-          f"{total} pull requests merged into Google and Meta open source: "
+          f"{total} pull requests merged into Google, Meta, AWS and Hugging Face open source: "
           + ", ".join(f"{sum(v['merged'].values())} in {k} ({', '.join(v['merged'])})" for k, v in data.items())))
 
 

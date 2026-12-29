@@ -15,5 +15,17 @@
       "nevergrad": 1
     },
     "open": 6
+  },
+  "AWS": {
+    "merged": {
+      "aws-parallelcluster": 1
+    },
+    "open": 4
+  },
+  "Hugging Face": {
+    "merged": {
+      "sentence-transformers": 2
+    },
+    "open": 2
   }
 }

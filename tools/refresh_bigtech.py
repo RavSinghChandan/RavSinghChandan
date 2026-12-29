@@ -1,4 +1,4 @@
-"""Count the merged and open pull requests in Google and Meta repositories (via gh) into tools/bigtech.json.
+"""Count the merged and open pull requests in Google, Meta, AWS and Hugging Face repositories (via gh) into tools/bigtech.json.
 
 Run before gen_profile_extra.py:  python3 tools/refresh_bigtech.py
 """
@@ -13,6 +13,8 @@ COMPANIES = {
     "Google": ["google", "google-deepmind", "google-research", "googleapis", "GoogleCloudPlatform",
                "jax-ml", "abseil", "tensorflow"],
     "Meta": ["facebookresearch", "facebook", "meta-llama", "meta-pytorch", "meta"],
+    "AWS": ["aws", "awslabs", "aws-samples", "amazon-science", "boto"],
+    "Hugging Face": ["huggingface"],
 }
 
 

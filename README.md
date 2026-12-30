@@ -86,7 +86,7 @@
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged+org%3Agoogle+org%3Afacebookresearch+org%3Aaws+org%3Ahuggingface"><img src="./assets/bigtech.svg" width="880" alt="12 pull requests merged into Google, Meta, AWS and Hugging Face open source: 7 in Google (sentencepiece, cluster-toolkit, jax, professional-services-data-validator, textfsm), 2 in Meta (ThreatExchange, nevergrad), 1 in AWS (aws-parallelcluster), 2 in Hugging Face (sentence-transformers)" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged+org%3Agoogle+org%3AGoogleCloudPlatform+org%3Afacebookresearch+org%3Aaws+org%3Ahuggingface"><img src="./assets/bigtech.svg" width="880" alt="13 pull requests merged into Google, Google Cloud, Meta, AWS and Hugging Face open source: 6 in Google (sentencepiece, bumble, jax, textfsm), 2 in Google Cloud (cluster-toolkit, professional-services-data-validator), 2 in Meta (ThreatExchange, nevergrad), 1 in AWS (aws-parallelcluster), 2 in Hugging Face (sentence-transformers)" /></a>
 
 </div>
 

@@ -6,6 +6,7 @@ and Deloitte green). Run after it:  python3 tools/gen_profile_extra.py
 import base64
 import io
 import json
+import re
 import os
 import sys
 
@@ -290,11 +291,14 @@ META_D = ("M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.
 META_LOGO = f'<path fill="#0866FF" d="{META_D}"/>'
 
 
+CLOUD_LOGO = ('<path fill="#4285F4" d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 0 0 4.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 0 0-2.821-4.552l-.043.043.006-.05A9.344 9.344 0 0 0 12.19 2.38zm-.358 4.146c1.244-.04 2.518.368 3.486 1.15a5.186 5.186 0 0 1 1.862 4.078v.518c3.53-.07 3.53 5.262 0 5.193h-5.193l-.008.009v-.04H6.785a2.59 2.59 0 0 1-1.067-.23h.001a2.597 2.597 0 1 1 3.437-3.437l3.013-3.012A6.747 6.747 0 0 0 8.11 8.24c.018-.01.04-.026.054-.023a5.186 5.186 0 0 1 3.67-1.69z"/>')
+
+
 def bigtech():
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "bigtech.json")) as fh:
         data = json.load(fh)
     pw, ph, py = 408, 218, 70
-    h = 336 + ph + 12
+    h = 336 + 2 * (ph + 12)
 
     def img(name, mime):
         with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", name), "rb") as fh:
@@ -302,15 +306,16 @@ def bigtech():
         return f'<image href="{uri}" width="46" height="46" preserveAspectRatio="xMidYMid meet"/>'
 
     b = [card_rect(0, 0, W, h, LINE, CARD, 12), f'<rect width="4" height="{h}" rx="2" fill="{GREEN}"/>',
-         T(36, 44, "MERGED INTO GOOGLE, META, AWS AND HUGGING FACE OPEN SOURCE", 12, MUTED, 700, "start", True, 'letter-spacing="1.6"')]
+         T(36, 44, "MERGED INTO GOOGLE, GOOGLE CLOUD, META, AWS AND HUGGING FACE OPEN SOURCE", 12, MUTED, 700, "start", True, 'letter-spacing="1.6"')]
     total = sum(sum(v["merged"].values()) for v in data.values())
-    parts = [("Google", GOOGLE_G, 2.1), ("Meta", META_LOGO, 2.3),
+    parts = [("Google", GOOGLE_G, 2.1), ("Google Cloud", CLOUD_LOGO, 2.1), ("Meta", META_LOGO, 2.3),
              ("AWS", img("aws-logo.jpg", "image/jpeg"), 1), ("Hugging Face", img("huggingface-logo.svg", "image/svg+xml"), 1)]
     for k, (name, logo, scale) in enumerate(parts):
         x, py = 36 + (k % 2) * (pw + 12), 70 + (k // 2) * (ph + 12)
+        cw = W - 72 if k == len(parts) - 1 and k % 2 == 0 else pw  # an odd last card takes the row
         info = data[name]
         n = sum(info["merged"].values())
-        b.append(card_rect(x, py, pw, ph, "#1d3a14", "#070b07", 10))
+        b.append(card_rect(x, py, cw, ph, "#1d3a14", "#070b07", 10))
         b.append(f'<g transform="translate({x+26},{py+26}) scale({scale})">{logo}</g>')
         b.append(T(x + 92, py + 62, name, 26, "#fff", 800))
         b.append(T(x + 28, py + 150, str(n), 76, GREEN, 800, "start", True))
@@ -322,12 +327,18 @@ def bigtech():
             y = py + 132 + i * 20
             b.append(f'<circle cx="{rx_+5}" cy="{y-5}" r="3.5" fill="{GREEN}"/>')
             b.append(T(rx_ + 16, y, repo.replace("professional-services-", ""), 13, "#e6e6e6", 500, "start", True)
-                     + (T(x + pw - 10, y, f"x{c}", 14, GREEN, 700, "end", True) if c > 1 else ""))
+                     + (T(x + cw - 10, y, f"x{c}", 14, GREEN, 700, "end", True) if c > 1 else ""))
     foot = "Under review:  " + "  ·  ".join(f'{info["open"]} in {nm}' for nm, info in data.items() if info["open"])
     b.append(T(36, h - 20, foot, 12.5, MUTED, 400, "start", True))
-    write("bigtech.svg", svg(W, h, "\n".join(b),
-          f"{total} pull requests merged into Google, Meta, AWS and Hugging Face open source: "
-          + ", ".join(f"{sum(v['merged'].values())} in {k} ({', '.join(v['merged'])})" for k, v in data.items())))
+    alt = (f"{total} pull requests merged into Google, Google Cloud, Meta, AWS and Hugging Face open source: "
+           + ", ".join(f"{sum(v['merged'].values())} in {k} ({', '.join(v['merged'])})" for k, v in data.items()))
+    write("bigtech.svg", svg(W, h, "\n".join(b), alt))
+    readme = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "README.md")
+    with open(readme) as fh:
+        text = fh.read()
+    text = re.sub(r'(src="\./assets/bigtech\.svg" width="880" alt=")[^"]*', lambda m: m.group(1) + alt, text)
+    with open(readme, "w") as fh:
+        fh.write(text)
 
 
 def main():

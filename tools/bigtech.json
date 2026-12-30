@@ -2,12 +2,13 @@
   "Google": {
     "merged": {
       "sentencepiece": 3,
+      "bumble": 1,
       "cluster-toolkit": 1,
       "jax": 1,
       "professional-services-data-validator": 1,
       "textfsm": 1
     },
-    "open": 26
+    "open": 25
   },
   "Meta": {
     "merged": {

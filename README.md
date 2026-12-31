@@ -80,13 +80,13 @@
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="653 merged pull requests across 57 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 210, Dec 261" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged"><img src="./assets/oss-stats.svg" width="880" alt="659 merged pull requests across 58 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 210, Dec 267" /></a>
 
 </div>
 
 <div align="center">
 
-<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged+org%3Agoogle+org%3AGoogleCloudPlatform+org%3Afacebookresearch+org%3Aaws+org%3Ahuggingface"><img src="./assets/bigtech.svg" width="880" alt="13 pull requests merged into Google, Google Cloud, Meta, AWS and Hugging Face open source: 6 in Google (sentencepiece, bumble, jax, textfsm), 2 in Google Cloud (cluster-toolkit, professional-services-data-validator), 2 in Meta (ThreatExchange, nevergrad), 1 in AWS (aws-parallelcluster), 2 in Hugging Face (sentence-transformers)" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3ARavSinghChandan+is%3Amerged+org%3Agoogle+org%3AGoogleCloudPlatform+org%3Afacebookresearch+org%3Aaws+org%3Ahuggingface"><img src="./assets/bigtech.svg" width="880" alt="14 pull requests merged into Google, Google Cloud, Meta, AWS and Hugging Face open source: 6 in Google (sentencepiece, bumble, jax, textfsm), 2 in Google Cloud (cluster-toolkit, professional-services-data-validator), 3 in Meta (ThreatExchange, nevergrad), 1 in AWS (aws-parallelcluster), 2 in Hugging Face (sentence-transformers)" /></a>
 
 </div>
 

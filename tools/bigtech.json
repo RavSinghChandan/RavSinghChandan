@@ -2,11 +2,11 @@
   "Google": {
     "merged": {
       "sentencepiece": 3,
+      "jax": 2,
       "bumble": 1,
-      "jax": 1,
       "textfsm": 1
     },
-    "open": 24
+    "open": 23
   },
   "Google Cloud": {
     "merged": {
@@ -20,7 +20,7 @@
       "ThreatExchange": 2,
       "nevergrad": 1
     },
-    "open": 5
+    "open": 6
   },
   "AWS": {
     "merged": {

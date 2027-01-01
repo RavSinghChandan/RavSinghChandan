@@ -17,10 +17,10 @@
   },
   "Meta": {
     "merged": {
-      "ThreatExchange": 2,
+      "ThreatExchange": 3,
       "nevergrad": 1
     },
-    "open": 6
+    "open": 4
   },
   "AWS": {
     "merged": {

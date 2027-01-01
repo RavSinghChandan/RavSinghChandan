@@ -21,8 +21,8 @@ PORTFOLIO_PHOTO = os.path.join(REPO, "..", "portfolio-app", "public", "chandan-p
 PHOTO = PORTFOLIO_PHOTO if os.path.exists(PORTFOLIO_PHOTO) else os.path.join(REPO, "chandan.jpeg")
 
 # Open-source numbers shown in the stats card. Update when they change.
-MERGED, LIBS = 663, 58
-MONTHS = [("Jul", 3), ("Aug", 45), ("Sep", 18), ("Oct", 116), ("Nov", 210), ("Dec", 271)]
+MERGED, LIBS = 665, 58
+MONTHS = [("Jul", 3), ("Aug", 45), ("Sep", 18), ("Oct", 116), ("Nov", 210), ("Dec", 271), ("Jan", 2)]
 TOP_LIBS = "fpdf2 · pypdf · doctr · svglib · marko · fonttools"
 FACT_TESTS = 637
 
@@ -134,14 +134,16 @@ def oss_stats():
          T(40, 198, f"across {LIBS} libraries", 17, MUTED, 400),
          T(40, 238, "fpdf2 · pypdf · doctr", 14, "#cfd6cb", 400, "start", True), T(40, 258, "svglib · marko · fonttools", 14, "#cfd6cb", 400, "start", True)]
     mx = max(v for _, v in MONTHS)
-    bx, base, bh, bw, gap = 440, 228, 150, 48, 18
-    b.append(T(bx, 50, "MERGED PRS PER MONTH · 2026", 12, MUTED, 700, "start", True, 'letter-spacing="1.6"'))
+    bx, base, bh = 440, 228, 150
+    step = min(66, (W - 30 - bx) // len(MONTHS))
+    bw = min(48, step - 10)
+    b.append(T(bx, 50, "MERGED PRS PER MONTH · SINCE JUL 2026", 12, MUTED, 700, "start", True, 'letter-spacing="1.6"'))
     b.append(f'<path d="M{bx-8} {base}H{W-30}" stroke="{LINE}"/>')
     cols = [TEAL, BLUE, AMBER, PURPLE, GREEN, TEAL]
     for i, (m, v) in enumerate(MONTHS):
-        x = bx + i * (bw + gap)
+        x = bx + i * step
         hh = max(4, v / mx * bh)
-        b.append(f'<rect x="{x}" y="{base-hh:.1f}" width="{bw}" height="{hh:.1f}" rx="3" fill="{cols[i]}" fill-opacity="{0.55 + 0.45*(i/(len(MONTHS) - 1)):.2f}" class="bar2" style="animation-delay:{i*0.18}s"/>')
+        b.append(f'<rect x="{x}" y="{base-hh:.1f}" width="{bw}" height="{hh:.1f}" rx="3" fill="{cols[i % len(cols)]}" fill-opacity="{0.55 + 0.45*(i/(len(MONTHS) - 1)):.2f}" class="bar2" style="animation-delay:{i*0.18}s"/>')
         b.append(T(x + bw / 2, base - hh - 8, str(v), 15, "#fff", 700, "middle", True))
         b.append(T(x + bw / 2, base + 20, m, 12, MUTED, 500, "middle", True))
     css = (".bar2{transform-box:fill-box;transform-origin:bottom;animation:bar2 1.3s cubic-bezier(.2,.8,.2,1)}@keyframes bar2{from{transform:scaleY(0)}}")

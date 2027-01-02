@@ -1,12 +1,12 @@
 {
   "Google": {
     "merged": {
+      "bumble": 3,
       "sentencepiece": 3,
       "jax": 2,
-      "bumble": 1,
       "textfsm": 1
     },
-    "open": 23
+    "open": 21
   },
   "Google Cloud": {
     "merged": {

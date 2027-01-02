@@ -60,5 +60,5 @@
 <text x="234.0" y="642.0" font-size="11" fill="#a7a8aa" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" letter-spacing="1.4">MERGED IN</text>
 <circle cx="239" cy="657" r="3.5" fill="#6EC63A"/>
 <text x="250.0" y="662.0" font-size="13" fill="#e6e6e6" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >sentence-transformers</text><text x="854.0" y="662.0" font-size="14" fill="#6EC63A" font-weight="700" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >x2</text>
-<text x="36.0" y="776.0" font-size="12.5" fill="#a7a8aa" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Under review:  21 in Google  ·  4 in Google Cloud  ·  5 in Meta  ·  4 in AWS  ·  2 in Hugging Face</text>
+<text x="36.0" y="776.0" font-size="12.5" fill="#a7a8aa" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Under review:  22 in Google  ·  4 in Google Cloud  ·  5 in Meta  ·  4 in AWS  ·  2 in Hugging Face</text>
 </svg>

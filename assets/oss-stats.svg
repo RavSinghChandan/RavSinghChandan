@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="677 merged pull requests across 58 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 210, Dec 271, Jan 14">
-<title>677 merged pull requests across 58 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 210, Dec 271, Jan 14</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img" aria-label="679 merged pull requests across 58 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 210, Dec 271, Jan 16">
+<title>679 merged pull requests across 58 libraries, per month: Jul 3, Aug 45, Sep 18, Oct 116, Nov 210, Dec 271, Jan 16</title>
 <defs></defs>
 <style>.bar2{transform-box:fill-box;transform-origin:bottom;animation:bar2 1.3s cubic-bezier(.2,.8,.2,1)}@keyframes bar2{from{transform:scaleY(0)}}</style>
 <rect x="0" y="0" width="900" height="292" rx="12" fill="#0b0b0b" stroke="#242424" />
 <rect width="4" height="292" rx="2" fill="#6EC63A"/>
 <text x="36.0" y="50.0" font-size="12" fill="#a7a8aa" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" letter-spacing="1.6">MERGED INTO AI / ML LIBRARIES</text>
-<text x="34.0" y="130.0" font-size="84" fill="#6EC63A" font-weight="800" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >677</text>
+<text x="34.0" y="130.0" font-size="84" fill="#6EC63A" font-weight="800" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >679</text>
 <text x="40.0" y="166.0" font-size="20" fill="#f2f2f2" font-weight="700" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >merged pull requests</text>
 <text x="40.0" y="198.0" font-size="17" fill="#a7a8aa" font-weight="400" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >across 58 libraries</text>
 <text x="40.0" y="238.0" font-size="14" fill="#cfd6cb" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >fpdf2 · pypdf · doctr</text>
@@ -30,7 +30,7 @@
 <rect x="745" y="78.0" width="48" height="150.0" rx="3" fill="#00ABAB" fill-opacity="0.93" class="bar2" style="animation-delay:0.8999999999999999s"/>
 <text x="769.0" y="70.0" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >271</text>
 <text x="769.0" y="248.0" font-size="12" fill="#a7a8aa" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Dec</text>
-<rect x="806" y="220.3" width="48" height="7.7" rx="3" fill="#00ABAB" fill-opacity="1.00" class="bar2" style="animation-delay:1.08s"/>
-<text x="830.0" y="212.3" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >14</text>
+<rect x="806" y="219.1" width="48" height="8.9" rx="3" fill="#00ABAB" fill-opacity="1.00" class="bar2" style="animation-delay:1.08s"/>
+<text x="830.0" y="211.1" font-size="15" fill="#fff" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >16</text>
 <text x="830.0" y="248.0" font-size="12" fill="#a7a8aa" font-weight="500" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" >Jan</text>
 </svg>
